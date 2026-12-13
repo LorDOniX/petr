@@ -15,6 +15,7 @@ import { decodeCp1250, encodeCp1250, normPath, vfs } from './vfs';
 import { CELL, Stage, type SpriteState } from './stage';
 import { WinUI, type Typ } from './winui';
 import { registerD3D, waitWith3D } from './d3dcmd';
+import { registerNet, releaseComm } from './netcmd';
 
 export interface IconVal {
   key: string; // identita předmětu (pro porovnání)
@@ -288,8 +289,14 @@ export class Interp {
     return rows;
   }
 
+  /** Konec programu: síťová hra, UDP a porty se uzavřou (okno může zůstat otevřené). */
+  endComm() {
+    releaseComm(this);
+  }
+
   stop() {
     this.stopped = true;
+    releaseComm(this);
     hooks.stop?.(this);
     this.dbg?.release();
     this.snd.destroy();
@@ -2917,3 +2924,4 @@ cmd(['FILE_CREATE', 'FILE_OPEN', 'FILE_MODI'], async function (n, f) {
 // ------------------------------------------------------------ 3D grafika, paměťové bloky, konfigurace, síť (d3dcmd.ts)
 
 registerD3D({ cmd, exp, part, pic, picParam, fileState: fsOf, readData, writeBytes, hooks });
+registerNet({ cmd, exp, part });

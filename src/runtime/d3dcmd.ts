@@ -1,5 +1,5 @@
 // Obsluha prvků 3D grafiky (DIRECT3D_*), paměťových bloků (MEMORY_*), konfigurace (INI_*)
-// a síťových her (GAME_*, jen náhrada bez sítě). Převod ExecCom/ExecNum/ExecLog/ExecTxt.cpp.
+// (síťové hry a komunikace jsou v netcmd.ts). Převod ExecCom/ExecNum/ExecLog/ExecTxt.cpp.
 import {
   CMP_ALWAYS, D3D, MAXDW, MS_FRAME, MS_OBJECT, MS_PARENT, RENDNORM, RENDPIC, RENDTRANS, STAGES, T_LIGHT, T_PICTURE,
   L_POINT, L_SPOT, L_DIRECTIONAL, type Frame as F3, type Tex,
@@ -367,7 +367,7 @@ class Heap {
   }
 }
 const HEAPS = new WeakMap<Interp, Heap>();
-function heap(it: Interp): Heap {
+export function heap(it: Interp): Heap {
   let h = HEAPS.get(it);
   if (!h) HEAPS.set(it, (h = new Heap()));
   return h;
@@ -1446,59 +1446,6 @@ export function registerD3D(H: D3DHelpers) {
   });
   cmd('INI_NUM', async function (n, f) {
     iniSet(this, H, String(ri(await this.argNum(n, f))));
-  });
-
-  // ---------------------------------------------------------- síťové hry (bez sítě)
-  part(['GAME_GROUP', 'GAME_DATA_GROUP']);
-  const NET = new WeakMap<Interp, { n: number[]; l: boolean[]; max: number }>();
-  const net = (it: Interp) => {
-    let s = NET.get(it);
-    if (!s) NET.set(it, (s = { n: new Array(8).fill(0), l: new Array(8).fill(false), max: 0 }));
-    return s;
-  };
-  for (const k of ['CONNECT_LIST', 'GAME_LIST', 'PLAYER_LIST']) exp(k, () => '');
-  for (const k of ['CONNECT_ACT', 'GAME_ACT', 'PLAYER_ACT', 'GAME_DATAT']) {
-    exp(k, () => '');
-    cmd(k, async function (n, f) {
-      const a = this.arg(n);
-      if (a) await this.text(a, f);
-    });
-  }
-  for (let i = 1; i <= 8; i++) {
-    exp('GAME_N' + i, function () {
-      return net(this).n[i - 1];
-    });
-    cmd('GAME_N' + i, async function (n, f) {
-      net(this).n[i - 1] = Math.max(-16384, Math.min(16383, ri(await this.argNum(n, f))));
-    });
-    exp('GAME_L' + i, function () {
-      return net(this).l[i - 1];
-    });
-    cmd('GAME_L' + i, async function (n, f) {
-      const a = this.arg(n);
-      net(this).l[i - 1] = a ? await this.bool(a, f) : false;
-    });
-  }
-  exp('GAME_HOST', () => false);
-  exp('PLAYER_MAX', function () {
-    return net(this).max;
-  });
-  cmd('PLAYER_MAX', async function (n, f) {
-    net(this).max = Math.max(0, ri(await this.argNum(n, f)));
-  });
-  exp('PLAYER_INX', () => -1);
-  exp('GAME_PACKET', () => -1);
-  exp('GAME_IP', () => '127.0.0.1');
-  for (const k of ['GAME_PACKET', 'GAME_DATAN', 'GAME_DATAB']) {
-    if (k !== 'GAME_PACKET') exp(k, () => 0);
-    cmd(k, async function (n, f) {
-      await this.argNum(n, f);
-    });
-  }
-  exp('GAME_DATAL', () => false);
-  cmd('GAME_DATAL', async function (n, f) {
-    const a = this.arg(n);
-    if (a) await this.bool(a, f);
   });
 }
 

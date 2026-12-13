@@ -155,7 +155,7 @@ input.rename { font: inherit; padding: 1px 3px; border: 1px solid #316ac5; min-w
 .stage-overlay { position: fixed; inset: 0; background: #0008; display: flex; align-items: center; justify-content: center; z-index: 100; }
 .stage-win { background: #ece9d8; border: 2px outset #fff; box-shadow: 0 10px 40px #000a; display: flex; flex-direction: column; }
 .stage-title {
-  position: relative; z-index: 6; /* křížek zůstane klikatelný i nad dialogem programu */
+  position: relative; z-index: 5001; /* křížek zůstane klikatelný i nad dialogem programu */
   display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 3px 4px 3px 8px;
   background: linear-gradient(90deg, #0a246a, #a6caf0); color: #fff; font-weight: bold;
 }
@@ -354,7 +354,7 @@ input.rename { font: inherit; padding: 1px 3px; border: 1px solid #316ac5; min-w
 
 /* dialogy programu (MessageBox, výběr souboru) */
 .stage-win { position: relative; }
-.stage-modal { position: absolute; inset: 0; background: #0004; display: flex; align-items: center; justify-content: center; z-index: 5; }
+.stage-modal { position: absolute; inset: 0; background: #0004; display: flex; align-items: center; justify-content: center; z-index: 5000; } /* nad plovoucími okny programu */
 .stage-dialog { background: #ece9d8; border: 2px outset #fff; box-shadow: 0 6px 24px #0008; min-width: 260px; max-width: 80%; }
 .stage-dialog .dlg-title { background: linear-gradient(90deg, #0a246a, #a6caf0); color: #fff; font-weight: bold; padding: 3px 8px; }
 .stage-dialog .dlg-body { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; }

@@ -89,7 +89,28 @@ Datové soubory her (např. `.DAT`) se nepřevádějí, program si je vyžádá 
 - Kreslí se přes WebGL2 do okna 3D nad grafikou programu. Prohlížeč musí WebGL2 podporovat (všechny současné ano).
 - Paměťové bloky, konfigurační soubory INI a obrázky či textury ze souborů pracují s virtuálním diskem.
 - Hry ze složky 3DGRAPH si při prvním spuštění vyžádají svůj datový soubor `.DAT` (vybere se z počítače a zůstane uložený v prohlížeči).
-- Stíny objektů (dosah stínu) se kreslí jako v Petrovi: stínové těleso do stencil bufferu a ztmavení na polovinu (`src/runtime/d3dshadow.ts`). Síťová hra a mixer nemají skutečné zařízení, hra jde hrát jen na jednom počítači.
+- Stíny objektů (dosah stínu) se kreslí jako v Petrovi: stínové těleso do stencil bufferu a ztmavení na polovinu (`src/runtime/d3dshadow.ts`). Mixer nemá skutečné zařízení. Síťová hra viz etapa 7.
+
+### Komunikace (etapa 7)
+
+- **Síťová hra** (prvky DirectPlay: spojení, hry, hráči, parametry hry, pakety) funguje mezi okny prohlížeče
+  a mezi počítači v síti. Okna jednoho prohlížeče se domluví sama (BroadcastChannel), ostatní počítače přes
+  vývojový server: na počítači s projektem spustit `npm run dev -- --host` a na druhém počítači otevřít
+  adresu, kterou Vite vypíše (`http://192.168.x.y:5173`). Server zprávy jen přeposílá, hru řídí hostitel
+  (kdo ji založil); když odejde, převezme ji další hráč jako v DirectPlay.
+- Seznam spojení obsahuje jediné spojení „Internet TCP/IP Connection For DirectPlay“ (program si ho vybere
+  i podle „TCP“). Hry se rozlišují podle jména programu, „IP adresa tohoto počítače“ je adresa, pod kterou
+  počítač vidí server (na stejném počítači 127.0.0.1).
+- **UDP pakety** (text i datový blok) se posílají stejnou cestou: na adresu jiného počítače, na 127.0.0.1
+  (okna na stejném počítači) nebo všem (255.255.255.255, adresa končící .255). Výchozí porty i velikost
+  bufferu jsou jako v Petrovi (5000, 512 bajtů). Skutečný UDP do jiných zařízení prohlížeč posílat neumí.
+- **Komunikační porty COM** jdou přes Web Serial API (Chrome a Edge, na `localhost` nebo https). Při prvním
+  otevření portu se program zeptá, který sériový port počítače mu má prohlížeč přiřadit; výběr si pamatuje.
+  „Pokračovat bez portů“ = program dostane -1 jako ve Windows bez portu a už se neptá. Změna rychlosti,
+  počtu bitů, parity nebo stopbitů port znovu otevře (Web Serial jinak neumí), 5 a 6 bitů prohlížeč nemá
+  (použije se 7), parita mark/space se nahradí žádnou. Signály CTS/RTS a DSR/DTR fungují, ale přesné
+  časování po milisekundách (např. PICDEV a jeho programátor) prohlížeč nezaručí.
+- Exportovaná hra (jeden soubor HTML) komunikuje jen mezi okny stejného prohlížeče.
 
 ## Co funguje (fáze 1 – grafika a řídicí struktury)
 
@@ -144,6 +165,9 @@ src/
   runtime/audio.ts     zvuk: přehrávání, konverze, WAV a ADPCM
   runtime/midi.ts      hudba: rozbor MIDI a syntezátor
   runtime/winui.ts     okna a ovládací prvky Windows
+  runtime/net.ts       síť: přenos mezi okny a počítači, náhrada DirectPlay, UDP
+  runtime/serial.ts    porty COM přes Web Serial
+  runtime/netcmd.ts    prvky komunikace (GAME_*, PLAYER_*, CONNECT_*, UDP_*, COM_*)
 public/peter-icons.png atlas ikon všech 1043 prvků
 scripts/gen-elements.py generátor dat ze zdrojáků Petra
 ```

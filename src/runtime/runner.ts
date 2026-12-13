@@ -47,6 +47,7 @@ export class Runner {
       this.interp = new Interp(env, this.stage);
       this.interp.dbg = this.dbg;
       await this.interp.run();
+      this.interp.endComm();
       this.stage.finished();
     } catch (e) {
       error = e as Error;

@@ -1,6 +1,6 @@
 # Petr ve webu – další etapy
 
-Stav k 10. 12. 2026 a návrh, jak pokračovat. Každá etapa je samostatně použitelná a dá se odevzdat zvlášť.
+Stav k 13. 12. 2026 a návrh, jak pokračovat. Každá etapa je samostatně použitelná a dá se odevzdat zvlášť.
 Zdroj pravdy pro chování prvků: zdrojáky Petra 2.50 (github.com/Panda381/Peter, složka `Loader/` = běh programu, `Prog*.cpp` / `BufProg.cpp` = editor).
 
 ## Hotovo (fáze 1)
@@ -72,9 +72,16 @@ Neumí se: vyhledání objektu (v Petrovi také není), uložení objektu do sou
 Po etapě 6 má všechny prvky podporované 135 ze 136 ukázkových programů (chybí jen sériový port v PICDEV).
 Všech 8 programů ve složce 3DGRAPH běží včetně her Třináct duchů, Bechtor a Turbo Cars (datový soubor `.DAT` si vyžádají při prvním spuštění).
 
-## Etapa 7 – komunikace (NTH)
+## Etapa 7 – komunikace (hotovo 13. 12. 2026)
 
-- Sériový port přes Web Serial (jen Chrome/Edge), síťová hra přes WebSocket/WebRTC místo DirectPlay. Až podle zájmu.
+1. **Přenos** (`src/runtime/net.ts`): okna jednoho prohlížeče přes BroadcastChannel, počítače v síti přes vývojový server (plugin `petr-net` ve `vite.config.ts` přeposílá zprávy websocketem HMR a každému oknu sdělí jeho IP adresu). Zprávy se nezdvojí (id zprávy), odpojení okna server ohlásí ostatním.
+2. **Síťová hra** místo DirectPlay: spojení „Internet TCP/IP Connection For DirectPlay“, hry stejného programu (podle jména programu), hostitel hru ohlašuje každých 0,5 s a obsluhuje připojení a hráče (nejnižší volné číslo hráče, jedinečná jména jako `SetNumObj`), parametry hry (8 slov: číslo + 0x4000, bit 15 = přepínač) mění jen hostitel, pakety se záhlavím odesílatele jako v Petrovi (vlastní se ignorují, číslo hráče mimo seznam = všem). Hostitel při odchodu předá hru dalšímu, když zmizí bez rozloučení, převezme ji první zbývající okno po 3 s.
+3. **UDP** na stejném přenosu: adresy podle IP okna (127.0.0.1 = stejný počítač, 255.255.255.255 a *.255 = všem), porty, velikost bufferu, přijatá adresa a port, text i datový blok přes paměťové bloky.
+4. **Porty COM** přes Web Serial (`src/runtime/serial.ts`): výběr portu v dialogu uvnitř okna programu (zapamatuje se podle USB výrobce a výrobku), příjem do bufferu na pozadí, rychlost, bity, parita, stopbity (znovuotevření portu), CTS/RTS, DSR/DTR.
+5. Skupiny palety bez vlastní obsluhy (soubory, komunikace, rozšíření řízení, tlačítka) už nejsou šedé.
+
+Ověřeno: Turbo Cars ve dvou oknech (různé profily prohlížeče, tedy přes server): založení a připojení ke hře, společný závod, po zavření okna hostitele hlášení „Spojení s hostitelským počítačem bylo přerušeno“. PICDEV se na port zeptá jednou a bez portu ohlásí nenalezenou jednotku. Testy UDP, parametrů hry a portu COM (s napodobeným sériovým portem) prošly.
+Ukázky: podporováno všech 136 ukázkových programů.
 
 ## Etapa 8 – okna a ovládací prvky Windows (hotovo 10. 12. 2026)
 
@@ -90,7 +97,7 @@ Po etapě 8 má všechny prvky podporované 127 ze 136 ukázkových programů a 
 Zbývá jen 3D (8 programů, jeden z nich i síťová hra) a sériový port (PICDEV).
 Rozdíly proti Windows: okno nejde maximalizovat jinak než na celou obrazovku ani minimalizovat; vzhled prvků je napodobený v HTML.
 
-## Etapa 9 – ladění a stíny (probíhá od 13. 12. 2026)
+## Etapa 9 – ladění a stíny (hotovo 13. 12. 2026)
 
 1. **Stíny ve 3D** (`src/runtime/d3dshadow.ts`) podle `D3DF_RendShadow`: obrys objektu z hran mezi osvícenými a neosvícenými ploškami, kužel do bodu dopadu stínu (směr ke světlu 0 × dosah stínu, potomci od rodiče), přední strany +1 a zadní −1 do stencil bufferu, pak ztmavení míst ve stínu na polovinu. Kreslí se po skupině 7, před průhlednými objekty.
 2. **Hromadný převod** `npm run convert -- <složka> [výstup]`: všechny `.exe` programy Petra ve složce → `.petr.json`, názvy složek a souborů malými písmeny bez diakritiky.
@@ -103,6 +110,13 @@ Rozdíly proti Windows: okno nejde maximalizovat jinak než na celou obrazovku a
 - Vzorové programy: přidávat ke každé etapě aspoň jeden.
 - Konzola: zatím jako textový panel pod oknem běžícího programu – čeká na potvrzení, zda takto vyhovuje.
 
+## Zbývající prvky
+
+Webová verze zatím neumí jen prvky, které v prohlížeči nemají přímou obdobu nebo je žádná ukázka nepoužívá:
+knihovny DLL (načtení, import a volání funkcí), registry Windows (klíče, texty, čísla), znaková sada (CODEPAGE),
+čtení a zápis předmětu (ICO) a sprajtu (SPR) do souboru a přezdívka souboru (ALIAS).
+
 ## Doporučené pořadí
 
-Dokončit etapu 9 (procházení her a ukázek), potom komunikace podle zájmu (sériový port přes Web Serial, síťová hra přes WebSocket/WebRTC).
+Všechny etapy jsou hotové. Dál podle zájmu: registry jako úložiště v prohlížeči, soubory ICO/SPR a přezdívky,
+případně síťová hra bez vývojového serveru (samostatný malý relay server nebo WebRTC pro exportované hry).

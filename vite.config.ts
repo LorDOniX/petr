@@ -137,8 +137,42 @@ function petrLibrary(): Plugin {
   }
 }
 
+/**
+ * Síť pro komunikační prvky Petra (etapa 7): zprávy z okna (import.meta.hot.send('petr:net'))
+ * server rozešle ostatním oknům, i na jiných počítačích v síti (npm run dev -- --host).
+ * Každé okno dostane IP adresu, pod kterou ho server vidí (GAME_IP, adresy UDP).
+ */
+function petrNet(): Plugin {
+  return {
+    name: 'petr-net',
+    configureServer(server) {
+      const ips = new WeakMap<object, string>();
+      const ids = new WeakMap<object, string>();
+      const norm = (a = '') => (a === '::1' ? '127.0.0.1' : a.replace(/^::ffff:/, '')) || '127.0.0.1';
+      server.ws.on('connection', (socket: any, req: import('node:http').IncomingMessage) => {
+        ips.set(socket, norm(req.socket.remoteAddress));
+        socket.on('close', () => {
+          const cid = ids.get(socket);
+          if (!cid) return;
+          const m = { t: 'gone', cid, from: 'server', mid: 'gone:' + cid };
+          for (const c of server.ws.clients) if (c.socket !== socket) c.send('petr:net', m);
+        });
+      });
+      server.ws.on('petr:net', (m: any, client) => {
+        if (!m || typeof m !== 'object') return;
+        if (m.t === 'hello') {
+          ids.set(client.socket, String(m.from));
+          client.send('petr:net', { t: 'welcome', to: m.from, ip: ips.get(client.socket) ?? '127.0.0.1' });
+          return;
+        }
+        for (const c of server.ws.clients) if (c !== client) c.send('petr:net', m);
+      });
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [petrLibrary()],
+  plugins: [petrLibrary(), petrNet()],
   server: { port: 5173 },
   build: { chunkSizeWarningLimit: 1000 },
 });

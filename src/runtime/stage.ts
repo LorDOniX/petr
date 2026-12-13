@@ -540,6 +540,21 @@ export class Stage {
     }).then(() => picked);
   }
 
+  /** Program otevírá komunikační port: výběr sériového portu musí potvrdit uživatel (Web Serial). */
+  askSerial(name: string, pick: () => Promise<boolean>): Promise<boolean> {
+    return this.modal((box, done) => {
+      box.innerHTML = `<div class="dlg-title">Komunikační port</div>
+        <div class="dlg-body"><div class="dlg-text"></div></div>
+        <div class="dlg-bar"><button class="pick">Vybrat port…</button><button class="skip">Pokračovat bez portů</button></div>`;
+      box.querySelector('.dlg-text')!.textContent = `Program chce otevřít port ${name}. Vyberte sériový port počítače, který mu má prohlížeč přiřadit (výběr si zapamatuje), nebo pokračujte bez portů (program se už na další porty nebude ptát).`;
+      box.querySelector('.pick')!.addEventListener('click', async () => {
+        if (await pick()) done(1);
+      });
+      box.querySelector('.skip')!.addEventListener('click', () => done(0));
+      setTimeout(() => (box.querySelector('.pick') as HTMLElement).focus());
+    }).then((v) => v === 1);
+  }
+
   /** Oblasti s vlastním kurzorem myši (souřadnice v políčkách, poslední má přednost). */
   private cursorRegs: { x1: number; y1: number; x2: number; y2: number; css: string }[] = [];
   setCursorRegion(x1: number, y1: number, w: number, h: number, css: string) {
