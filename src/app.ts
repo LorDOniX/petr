@@ -13,6 +13,7 @@ import { Runner } from './runtime/runner';
 import { MusicPlayer } from './runtime/midi';
 import { loadSong } from './runtime/music';
 import { importPetExe } from './formats/petexe';
+import { browsePrograms } from './progbrowser';
 import { exportHtml } from './export/pack';
 import { TreeView, drag, type DragPayload, type DropPos, type TreeAdapter } from './tree';
 
@@ -261,6 +262,7 @@ export class App {
       ).join('')}
         <input class="tb-find" type="search" placeholder="hledaný text" title="Hledaný text – Enter: další, Shift+Enter: předchozí" />
         <span class="tb-right">
+          <button data-a="programs" class="txt" title="Otevřít program ze složky převedených programů (složky a programy s ikonami jako v Petrovi)">Otevřít program</button>
           <button data-a="new" class="txt" title="Nový program">Nový</button>
           <button data-a="export" class="txt" title="Uložit program jako samostatnou webovou hru (jeden soubor HTML)">Exportovat hru</button>
           <button data-a="help" class="txt" title="Nápověda k vybranému prvku (F1)">?</button>
@@ -386,6 +388,14 @@ export class App {
       'Místní proměnné a funkce' + (this.localOwner && this.localOwner.role !== 'main' ? ' – ' + displayName(this.localOwner) : '');
     this.applyZoom();
     this.updateToolbar();
+  }
+
+  /** Okno „Otevřít program“ se složkami a programy s ikonami (programs-web). */
+  private async openFromPrograms() {
+    const r = await browsePrograms();
+    if (!r) return;
+    this.load(r.prog);
+    this.status('Program „' + r.prog.name + '“ otevřen ze složky programů (' + r.path + '). Spustíte ho klávesou F5.');
   }
 
   private load(p: Program) {
@@ -1556,6 +1566,8 @@ export class App {
         return this.fileInput.click();
       case 'save':
         return this.saveFile();
+      case 'programs':
+        return void this.openFromPrograms();
       case 'new':
         return this.newProgram();
       case 'export':

@@ -375,7 +375,7 @@ export function heap(it: Interp): Heap {
 
 // ------------------------------------------------------------------ konfigurační soubory INI
 
-interface IniState {
+export interface IniState {
   file: string;
   section: string;
   key: string;
@@ -393,15 +393,14 @@ function iniOf(it: Interp, H: D3DHelpers): IniState {
   return s;
 }
 
-function iniLines(it: Interp, H: D3DHelpers, s: IniState): { path: string; lines: string[] } {
+function iniLines(it: Interp, H: Pick<D3DHelpers, 'fileState'>, s: IniState): { path: string; lines: string[] } {
   const path = normPath(s.file, H.fileState(it).cwd);
   const fl = vfs.get(path);
   const txt = fl && !fl.dir ? decodeCp1250(fl.data) : '';
   return { path, lines: txt ? txt.split(/\r\n|\n|\r/) : [] };
 }
 
-function iniGet(it: Interp, H: D3DHelpers, dflt: string): string {
-  const s = iniOf(it, H);
+export function iniGet(it: Interp, H: Pick<D3DHelpers, 'fileState'>, dflt: string, s: IniState = iniOf(it, H as D3DHelpers)): string {
   const { lines } = iniLines(it, H, s);
   dflt = dflt.trim();
   const sec = s.section.trim().toLowerCase();
@@ -437,8 +436,7 @@ function iniGet(it: Interp, H: D3DHelpers, dflt: string): string {
   return dflt;
 }
 
-function iniSet(it: Interp, H: D3DHelpers, value: string | null) {
-  const s = iniOf(it, H);
+export function iniSet(it: Interp, H: Pick<D3DHelpers, 'fileState'>, value: string | null, s: IniState = iniOf(it, H as D3DHelpers)) {
   if (!s.section) return;
   const { path, lines } = iniLines(it, H, s);
   const sec = s.section.trim().toLowerCase();
@@ -1436,7 +1434,7 @@ export function registerD3D(H: D3DHelpers) {
   });
   cmd('INI_STRING', async function (n, f) {
     const a = this.arg(n);
-    iniSet(this, H, a ? await this.text(a, f) : '');
+    iniSet(this, H, a ? await this.text(a, f) : null); // bez hodnoty = zrušení parametru
   });
   exp('INI_NUM', async function (n, f) {
     const a = this.arg(n);
@@ -1445,7 +1443,7 @@ export function registerD3D(H: D3DHelpers) {
     return m ? parseInt(m[0], 10) : 0;
   });
   cmd('INI_NUM', async function (n, f) {
-    iniSet(this, H, String(ri(await this.argNum(n, f))));
+    iniSet(this, H, this.arg(n) ? String(ri(await this.argNum(n, f))) : null);
   });
 }
 

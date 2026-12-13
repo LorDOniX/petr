@@ -68,6 +68,12 @@ Klávesy: F5, Ctrl+O, Ctrl+S, Ctrl+Z, Ctrl+Y, Ctrl+X/C/V, Delete, Ctrl+A, Alt+�
 `npm run convert -- <složka s programy> [výstupní složka]` převede všechny programy Petra (`.exe`) ve složce i podsložkách do formátu `.petr.json` (se stejnou strukturou složek; názvy složek i souborů malými písmeny a bez diakritiky, např. `Hry/Čáp.exe` → `hry/cap.petr.json`).
 Bez zadání výstupu se výsledky uloží do sousední složky `<složka>-web`. Originály se nemění, soubory, které nejsou programem Petra, se přeskočí.
 Datové soubory her (např. `.DAT`) se nepřevádějí, program si je vyžádá při prvním spuštění. Nástroj je ve `scripts/convert.ts` (staví se do `tools/convert.mjs`).
+Do každé výstupní složky zapíše `aliases.ini` s českými (a dalšími) názvy programů a složek z původních `ALIASES.INI`, např. `3dgraph=3D grafika`, `autodrom.petr.json=Autodrom`. Program bez přezdívky dostane původní jméno souboru.
+
+### Otevřít program (prohlížeč programů)
+
+Tlačítko **Otevřít program** v horní liště ukáže složku `programs-web` jako mřížku ikon jako v Petrovi: složky a programy s ikonou a českým názvem z `aliases.ini`. Dvojklik (nebo Enter) otevře složku nebo program, Backspace a **Nahoru** vede o složku výš, Esc zavře. Poslední složka se pamatuje.
+Seznam a soubory dodává vývojový server (`/programs-list`, `/programs/…`), jinou složku lze zadat proměnnou `PETR_PROGRAMS`.
 
 ### Zvuk a hudba (etapa 4)
 
@@ -112,6 +118,18 @@ Datové soubory her (např. `.DAT`) se nepřevádějí, program si je vyžádá 
   časování po milisekundách (např. PICDEV a jeho programátor) prohlížeč nezaručí.
 - Exportovaná hra (jeden soubor HTML) komunikuje jen mezi okny stejného prohlížeče.
 
+### Registry, předměty a sprajty v souborech (etapa 10)
+
+- **Registry Windows** (skupina klíčů, klíč, položka, text a číslo) se ukládají v prohlížeči (localStorage)
+  a vydrží i po zavření okna. Výchozí klíč je jako v Petrovi `Software\<Jméno programu>`, položka `Config`.
+  Zápis bez hodnoty položku zruší, čtení nastavené položky vrátí zadanou výchozí hodnotu, když položka chybí.
+- **Předmět (ICO)** a **sprajt (SPR)** jdou číst a zapisovat v souborech virtuálního disku od aktuální pozice,
+  stejně jako obrázky. Předmět se ukládá jako ikona 32 × 32 s 256 barvami Petra, sprajt ve formátu SPR,
+  který načte i původní Petr. Načtený sprajt se přiřazením převezme do proměnné sprajtu (poloha zůstane).
+- **Přezdívka souboru** (ALIAS) čte a zapisuje `ALIASES.INI` ve složce souboru (sekce `[LANGID 5]` = čeština,
+  při čtení i další jazyky). **Znaková sada** si pamatuje nastavené číslo, texty jsou v Unicode.
+- Konfigurační soubory INI: zápis textu nebo čísla bez hodnoty parametr zruší (jako v Petrovi).
+
 ## Co funguje (fáze 1 – grafika a řídicí struktury)
 
 - **Okna**: Společné proměnné a funkce (výchozí program jako v originálu: hlavní funkce, plocha,
@@ -149,6 +167,7 @@ parametry programu z URL (`?param=…` → „parametry programu“).
 ```
 src/
   app.ts               hlavní okno, stromy, pravidla přetahování, detail
+  progbrowser.ts       okno Otevřít program (mřížka složek a programů)
   tree.ts              stromový pohled (rozbalování, výběr, přetahování, přejmenování)
   model.ts             datový model programu, výchozí program, uložení
   elements.ts          definice prvků Petra a atlas ikon
@@ -168,6 +187,8 @@ src/
   runtime/net.ts       síť: přenos mezi okny a počítači, náhrada DirectPlay, UDP
   runtime/serial.ts    porty COM přes Web Serial
   runtime/netcmd.ts    prvky komunikace (GAME_*, PLAYER_*, CONNECT_*, UDP_*, COM_*)
+  runtime/misccmd.ts   registry, znaková sada, přezdívky, předměty a sprajty v souborech
+  formats/ico.ts       čtení a zápis ikon ICO
 public/peter-icons.png atlas ikon všech 1043 prvků
 scripts/gen-elements.py generátor dat ze zdrojáků Petra
 ```

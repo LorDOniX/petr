@@ -16,6 +16,7 @@ import { CELL, Stage, type SpriteState } from './stage';
 import { WinUI, type Typ } from './winui';
 import { registerD3D, waitWith3D } from './d3dcmd';
 import { registerNet, releaseComm } from './netcmd';
+import { registerMisc } from './misccmd';
 
 export interface IconVal {
   key: string; // identita předmětu (pro porovnání)
@@ -2925,3 +2926,4 @@ cmd(['FILE_CREATE', 'FILE_OPEN', 'FILE_MODI'], async function (n, f) {
 
 registerD3D({ cmd, exp, part, pic, picParam, fileState: fsOf, readData, writeBytes, hooks });
 registerNet({ cmd, exp, part });
+registerMisc({ cmd, exp, part, fileState: fsOf, readData, writeBytes });

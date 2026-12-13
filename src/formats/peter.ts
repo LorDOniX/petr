@@ -214,3 +214,81 @@ export function decodeMap(buf: ArrayBuffer): MapData {
   }
   return { w, h, icons, cells };
 }
+
+/** Délka sprajtu SPR v souboru od daného místa (0 = neplatný sprajt), podle CSprite::LoadFile. */
+export function sprLength(u8: Uint8Array, off: number): number {
+  if (off + 40 > u8.length) return 0;
+  const dv = new DataView(u8.buffer, u8.byteOffset + off);
+  if (String.fromCharCode(u8[off], u8[off + 1], u8[off + 2], u8[off + 3]) !== 'PSPR') return 0;
+  const faze = dv.getInt32(4, true), smer = dv.getInt32(8, true), klid = dv.getInt32(12, true);
+  const w = dv.getUint16(16, true), h = dv.getUint16(18, true);
+  const pals = dv.getInt16(36, true), format = dv.getInt16(38, true);
+  if (faze < 1 || smer < 1 || klid < 1 || klid > faze || w < 1 || h < 1 || pals < 10 || pals > 256 || format > 1 || format < 0) return 0;
+  let len = 40 + pals * 4;
+  if (format === 1) {
+    if (off + len + 4 > u8.length) return 0;
+    len += 4 + dv.getInt32(len, true);
+  } else len += faze * smer * w * h;
+  return off + len <= u8.length ? len : 0;
+}
+
+/** Převod barvy na index palety Petra (0 = průhledná, 1 = stín, jinak nejbližší barva). */
+export function paletteIndexer(pal: number[][]): (r: number, g: number, b: number, a: number) => number {
+  const cache = new Map<number, number>();
+  return (r, g, b, a) => {
+    if (a < 40) return 0;
+    if (a < 200) return 1;
+    const k = (r << 16) | (g << 8) | b;
+    let best = cache.get(k);
+    if (best !== undefined) return best;
+    let bd = Infinity;
+    best = 2;
+    for (let i = 2; i < pal.length; i++) {
+      const p = pal[i];
+      const d = (p[0] - r) ** 2 * 3 + (p[1] - g) ** 2 * 4 + (p[2] - b) ** 2 * 2;
+      if (d < bd) {
+        bd = d;
+        best = i;
+      }
+    }
+    cache.set(k, best);
+    return best;
+  };
+}
+
+/** Zápis sprajtu do formátu SPR (nekomprimovaná data, formát 0 – Petr ho načte stejně). */
+export function encodeSpr(s: SpriteData, pal: number[][]): Uint8Array {
+  const n = s.faze * s.smer;
+  const pals = pal.length;
+  const head = 40 + pals * 4;
+  const out = new Uint8Array(head + n * s.w * s.h);
+  const dv = new DataView(out.buffer);
+  out.set([0x50, 0x53, 0x50, 0x52]); // PSPR
+  dv.setInt32(4, s.faze, true);
+  dv.setInt32(8, s.smer, true);
+  dv.setInt32(12, s.klid, true);
+  dv.setUint16(16, s.w, true);
+  dv.setUint16(18, s.h, true);
+  dv.setInt32(20, s.delay, true);
+  dv.setInt32(24, s.level, true);
+  dv.setFloat64(28, s.kroku, true);
+  dv.setInt16(36, pals, true);
+  dv.setInt16(38, 0, true);
+  for (let i = 0; i < pals; i++) {
+    out[40 + i * 4] = pal[i][2];
+    out[41 + i * 4] = pal[i][1];
+    out[42 + i * 4] = pal[i][0];
+  }
+  const idx = paletteIndexer(pal);
+  for (let f = 0; f < n; f++) {
+    const img = s.frames[f];
+    const base = head + f * s.w * s.h;
+    for (let y = 0; y < s.h; y++)
+      for (let x = 0; x < s.w; x++) {
+        const o = (y * img.w + x) * 4;
+        const d = img && x < img.w && y < img.h ? img.data : null;
+        out[base + (s.h - 1 - y) * s.w + x] = d ? idx(d[o], d[o + 1], d[o + 2], d[o + 3]) : 0;
+      }
+  }
+  return out;
+}

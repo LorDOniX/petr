@@ -138,6 +138,129 @@ function petrLibrary(): Plugin {
 }
 
 /**
+ * Převedené programy (výstup `npm run convert`, výchozí složka ./programs-web, jiná: PETR_PROGRAMS)
+ * pro okno „Otevřít program“ jako v Petrovi: složky a programy s ikonami a českými názvy.
+ *
+ *  /programs-list?dir=<cesta>   obsah složky: [{ n: název, p: cesta, d?: 1, i?: ikona (data URL) }]
+ *  /programs/<cesta>            soubor programu (.petr.json)
+ *
+ * Názvy: aliases.ini ve složce ([LANGID 5], jinak 9), jinak jméno programu (hlavní funkce), jinak jméno souboru.
+ */
+const PROGRAMS = path.resolve(process.env.PETR_PROGRAMS ?? path.join(__dirname, 'programs-web'));
+
+function readIniAliases(dir: string): Record<string, string> {
+  const file = fs.existsSync(dir) ? fs.readdirSync(dir).find((f) => f.toLowerCase() === 'aliases.ini') : undefined;
+  if (!file) return {};
+  const buf = fs.readFileSync(path.join(dir, file));
+  let text: string;
+  try {
+    text = new TextDecoder('utf-8', { fatal: true }).decode(buf).replace(/^\ufeff/, '');
+  } catch {
+    text = cp1250.decode(buf);
+  }
+  const secs: Record<string, Record<string, string>> = {};
+  let cur: Record<string, string> | null = null;
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    const m = /^\[(.+)\]$/.exec(line);
+    if (m) {
+      cur = secs[m[1].toUpperCase().replace(/\s+/g, ' ')] ??= {};
+      continue;
+    }
+    const eq = line.indexOf('=');
+    if (cur && eq > 0 && !line.startsWith(';')) cur[line.slice(0, eq).trim().toLowerCase()] = line.slice(eq + 1).trim();
+  }
+  return { ...(secs['LANGID 9'] ?? {}), ...(secs['LANGID 5'] ?? {}) };
+}
+
+/** Jméno a ikona programu z .petr.json (hlavní funkce), s mezipamětí podle času změny. */
+const progInfo = new Map<string, { t: number; name: string; ico?: string }>();
+function programInfo(file: string): { name: string; ico?: string } {
+  const t = fs.statSync(file).mtimeMs;
+  const c = progInfo.get(file);
+  if (c && c.t === t) return c;
+  let name = '', ico: string | undefined;
+  try {
+    const p = JSON.parse(fs.readFileSync(file, 'utf8'));
+    name = String(p.name ?? '');
+    const find = (l: any[]): any => {
+      for (const n of l ?? []) {
+        if (n.role === 'main') return n;
+        const r = find(n.children);
+        if (r) return r;
+      }
+      return null;
+    };
+    const main = find(p.global);
+    if (main?.ico) ico = main.ico;
+  } catch {
+    /* poškozený soubor */
+  }
+  const r = { t, name, ico };
+  progInfo.set(file, r);
+  return r;
+}
+
+function petrPrograms(): Plugin {
+  const middleware = (req: import('node:http').IncomingMessage, res: import('node:http').ServerResponse, next: () => void) => {
+    const u = new URL(req.url ?? '/', 'http://x');
+    if (u.pathname === '/programs-list') {
+      const rel = (u.searchParams.get('dir') ?? '').replace(/^[\\/]+|[\\/]+$/g, '');
+      const dir = path.resolve(PROGRAMS, rel);
+      res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      if (!dir.startsWith(PROGRAMS) || !fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) {
+        res.end(JSON.stringify({ root: PROGRAMS, exists: fs.existsSync(PROGRAMS), items: [] }));
+        return;
+      }
+      const al = readIniAliases(dir);
+      const folders: { n: string; p: string; d: 1 }[] = [];
+      const progs: { n: string; p: string; i?: string }[] = [];
+      for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+        const p = rel ? `${rel}/${e.name}` : e.name;
+        const key = e.name.toLowerCase();
+        if (e.isDirectory()) folders.push({ n: al[key] ?? e.name, p, d: 1 });
+        else if (/\.(petr\.json|petr|json)$/i.test(e.name) && key !== 'aliases.json') {
+          const info = programInfo(path.join(dir, e.name));
+          progs.push({ n: al[key] ?? (info.name || e.name.replace(/\.petr\.json$|\.json$|\.petr$/i, '')), p, i: info.ico });
+        }
+      }
+      // stejné jméno programu u dvou souborů (např. kopie programu): rozliší je jméno souboru
+      const count = new Map<string, number>();
+      for (const x of progs) count.set(x.n, (count.get(x.n) ?? 0) + 1);
+      for (const x of progs)
+        if ((count.get(x.n) ?? 0) > 1 && !al[x.p.split('/').pop()!.toLowerCase()]) {
+          const f = x.p.split('/').pop()!.replace(/\.petr\.json$|\.json$|\.petr$/i, '');
+          x.n = f.charAt(0).toUpperCase() + f.slice(1);
+        }
+      const sort = (a: { n: string }, b: { n: string }) => a.n.localeCompare(b.n, 'cs');
+      res.end(JSON.stringify({ root: PROGRAMS, exists: true, items: [...folders.sort(sort), ...progs.sort(sort)] }));
+      return;
+    }
+    if (u.pathname.startsWith('/programs/')) {
+      const file = path.resolve(PROGRAMS, decodeURIComponent(u.pathname.slice(10)));
+      if (!file.startsWith(PROGRAMS) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
+        res.statusCode = 404;
+        res.end('not found');
+        return;
+      }
+      res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      fs.createReadStream(file).pipe(res);
+      return;
+    }
+    next();
+  };
+  return {
+    name: 'petr-programs',
+    configureServer(server) {
+      server.middlewares.use(middleware);
+    },
+    configurePreviewServer(server) {
+      server.middlewares.use(middleware);
+    },
+  };
+}
+
+/**
  * Síť pro komunikační prvky Petra (etapa 7): zprávy z okna (import.meta.hot.send('petr:net'))
  * server rozešle ostatním oknům, i na jiných počítačích v síti (npm run dev -- --host).
  * Každé okno dostane IP adresu, pod kterou ho server vidí (GAME_IP, adresy UDP).
@@ -172,7 +295,7 @@ function petrNet(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [petrLibrary(), petrNet()],
+  plugins: [petrLibrary(), petrPrograms(), petrNet()],
   server: { port: 5173 },
   build: { chunkSizeWarningLimit: 1000 },
 });

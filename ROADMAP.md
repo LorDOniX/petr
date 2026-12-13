@@ -104,6 +104,16 @@ Rozdíly proti Windows: okno nejde maximalizovat jinak než na celou obrazovku a
 3. **Opravy z hraní**: zavírání okna křížkem (i nad dialogem, program končící na požadavek zavře okno), program s okenními prvky nebo 3D po skončení zavře okno, Esc po skončení, Alt+Enter = celá obrazovka, program se neptá na vlastní konfiguraci (.cfg, .ini, .sav). Esc patří programu, který čte klávesnici (herní menu), takový program se ukončí křížkem. Nadpis v dialozích zadání textu a souboru (uložení a načtení hry).
 4. **Prošlé hry**: Třináct duchů (úvod, menu, hra, menu Esc, uložení pozice), Bechtor (obchod, mise), Turbo Cars (závod), Penguins (high detail se stíny), Point 236 (hra, menu). Výkon: JavaScript zabere jen pár procent času snímku, zbytek je vykreslení na grafické kartě.
 
+## Etapa 10 – registry a soubory předmětů a sprajtů (hotovo 13. 12. 2026)
+
+1. **Registry** (`src/runtime/misccmd.ts`): REG_KEY, REG_SUBKEY, REG_VALUE, REG_STRING, REG_NUM nad úložištěm prohlížeče (localStorage `petr-registry`), klíče a položky bez rozlišení velikosti písmen jako ve Windows. Výchozí klíč `Software\<Jméno programu>`, položka `Config`; zápis bez hodnoty = zrušení položky, čtení s parametrem = výchozí hodnota.
+2. **Předmět a sprajt v souboru** (FILE_ICON, FILE_SPRITE) podle `CIcon::LoadFile/SaveFile` a `CSprite::LoadFile/SaveFile`: ICO se vybírá 32 × 32 (jinak 16 × 16 zvětšená), 4/8/24/32 bitů s maskou; zápis jako 256barevná ikona s paletou Petra. SPR se čte komprimovaný i nekomprimovaný, zapisuje se nekomprimovaný (formát 0, Petr ho načte). Nový `src/formats/ico.ts`, `encodeSpr` a `sprLength` v `src/formats/peter.ts`.
+3. **Přezdívka souboru** (ALIAS) přes `ALIASES.INI` ve složce souboru, **znaková sada** (CODEPAGE) jako uložené číslo.
+4. Oprava: INI_STRING a INI_NUM bez hodnoty parametr zruší (dřív zapsaly prázdný text nebo 0).
+5. **Otevřít program**: tlačítko v horní liště a okno s mřížkou složek a programů (`src/progbrowser.ts`) s ikonami a českými názvy; seznam dodává plugin `petrPrograms` ve `vite.config.ts`. Převod `npm run convert` zapisuje do každé složky `aliases.ini` s názvy z původních `ALIASES.INI`.
+
+Neimplementované zůstávají jen knihovny DLL (volání funkcí Windows z prohlížeče nejde).
+
 ## Průběžně
 
 - Testy: automatické testy interpretu na vzorových programech (`examples/`) a snímky obrazovky UI.
@@ -112,11 +122,9 @@ Rozdíly proti Windows: okno nejde maximalizovat jinak než na celou obrazovku a
 
 ## Zbývající prvky
 
-Webová verze zatím neumí jen prvky, které v prohlížeči nemají přímou obdobu nebo je žádná ukázka nepoužívá:
-knihovny DLL (načtení, import a volání funkcí), registry Windows (klíče, texty, čísla), znaková sada (CODEPAGE),
-čtení a zápis předmětu (ICO) a sprajtu (SPR) do souboru a přezdívka souboru (ALIAS).
+Webová verze neumí jen knihovny DLL (načtení, import a volání funkcí). Žádná z ukázek ani z převedených programů je nepoužívá.
 
 ## Doporučené pořadí
 
-Všechny etapy jsou hotové. Dál podle zájmu: registry jako úložiště v prohlížeči, soubory ICO/SPR a přezdívky,
-případně síťová hra bez vývojového serveru (samostatný malý relay server nebo WebRTC pro exportované hry).
+Všechny etapy jsou hotové. Dál podle zájmu: síťová hra bez vývojového serveru (samostatný malý relay server
+nebo WebRTC pro exportované hry), případně náhrada nejčastějších funkcí DLL (např. zvuk nebo čas z Windows API).
