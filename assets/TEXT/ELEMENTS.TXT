@@ -1,0 +1,92 @@
+Aktinium
+Americium
+Antimon (Stibium)
+Argon
+Arsen
+Baryum
+Beryllium (Glucinium Gl)
+Bor
+Brom
+Cer
+Cesium
+Cín (Stannum)
+Curium
+Draslík (Kalium)
+Dusík (Nitrogenium)
+Dysprosium
+Erbium
+Europium
+Fluor
+Fosfor (Phosphorus)
+Gadolinium
+Gallium
+Germanium
+Hafnium (Celticum Ct)
+Helium
+Hlinik (Aluminium)
+Holmium
+Hoøèík (Magnesium)
+Chlor
+Chrom
+Indium
+Iridium
+Jod
+Kadmium (Cadmium)
+Kobalt (Cobaltum)
+Krypton
+Køemík (Silicium)
+Kyslík (Oxygenium)
+Lanthan
+Lithium
+Lutecium (Cassiopeium Cp)
+Mangan
+Mìï (Cuprum)
+Molybden
+Neodym
+Neon
+Neptunium
+Nikl
+Niob (Columbium Cb)
+Olovo (Plumbum)
+Osmium
+Palladium
+Platina
+Plutonium
+Polonium
+Praseodym
+Protaktinium
+Radium
+Radon
+Rhenium
+Rhodium
+Rtu (Hydrargyrum)
+Rubidium
+Ruthenium
+Samarium
+Selen
+Síra (Sulfur)
+Skandium (Scandium)
+Sodík (Natrium)
+Stroncium
+Støibro (Argentum)
+Tantal
+Telur
+Terbium
+Thallium
+Thorium
+Thulium
+Titan
+Uhlík (Carboneum)
+Uran
+vanad
+Vápník (Calcium)
+Vizmut (Bismuthum)
+Vodík (Hydrogenium)
+Wolfram (Tungsten)
+Xenon
+Ytterbium
+Yttrium
+Zinek
+Zirkon
+Zlato (Aurum)
+elezo(Ferrum)

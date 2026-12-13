@@ -1,0 +1,36 @@
+--------------------------------- ENGLISH -----------------------------
+Pov2Spr v1.1 - pictures to sprite conversion; (c) Ing. Miroslav Nemecek
+
+   POV2SPR in out dir still move delay level step dither
+               in ....... input file BMP of the first picture
+               out ...... output file SPR of the sprite
+               dir ...... number of directions 0 to 1000
+               still .... number of standstill phases 1 to 1000
+               move ..... number of moving phases 0 to 1000
+               delay .... delay between phases in milliseconds
+               level .... level to be displayed, 0=items
+               step ..... number of phases per one-step distance
+               dither ... use dithering 1=yes, 0=no
+
+All parameters must be entered. Input pictures are numbered in the name
+(fixed number of digits). Pictures are loaded in sequence of columns
+- that means all directions of phase 0, then all directions of phase 2
+and so on. Dimensions of all pictures must be same.
+---------------------------------- CZECH ------------------------------
+Pov2Spr v1.1 - konverze obrazku na sprajt; (c) Ing. Miroslav Nemecek
+
+   POV2SPR vstup vystup smery klid pohyb prodleva hladina krok dither
+               vstup .... vstupni soubor BMP prvniho obrazku
+               vystup ... vystupni soubor SPR sprajtu
+               smery .... pocet smeru 0 az 1000
+               klid ..... pocet klidovych fazi 1 az 1000
+               pohyb .... pocet fazi pohybu 0 az 1000
+               prodleva . prodleva mezi fazemi v milisekundach
+               hladina .. hladina k zobrazeni, 0=predmety
+               krok ..... pocet fazi na jednotkovou vzdalenost
+               dither ... pouzit dithering 1=ano, 0=ne
+
+Pri pouziti je nutno zadat vsechny parametry. Vstupni obrazky jsou cislovany
+ve jmenu (pevny pocet cislic). Obrazky se nacitaji v poradi po sloupcich
+- tj. nejdrive vsechny smery faze 0, vsechny smery faze 1 atd. Rozmery vsech
+obrazku musi byt stejne.

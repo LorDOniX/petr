@@ -1,0 +1,38 @@
+--------------------------------- ENGLISH ----------------------------------
+1.- Install rendering program POVRay version 3.0 (you can get it from internet
+    address http://www.compuserve.com or http://www.povray.org, or you can
+    find it on the Peter's distribution CD-ROM, too).
+
+2.- Copy the PVEngine.EXE file and its *.DLLs from the folder BIN
+    to this folder SOURCE.
+
+3.- By running ALL.BAT it will start generating of sprite (it can be run in
+    every folder independently). When starting again then already generated
+    pictures and sprites are not generated again.
+
+For single sprites are ready the INI files in their folders. When opening
+the INI file with the POVRay program the sprite can be generated alone.
+When generating sprite the POVRay creates a single pictures of the sprite.
+With the Pov2Spr.exe program (which is located in Source folder) these
+pictures are converted into the sprite. Parameters of the Pov2Spr program
+are printed out by running the Pov2Spr program without any parameters.
+When using the program all parameters must be entered.
+
+--------------------------------- CZECH -------------------------------------
+1.- Nainstalujte renderovaci program POVRay verze 3.0 (lze ziskat napr. na
+    internetovske adrese http://www.compuserve.com nebo http://www.povray.org,
+    naleznete jej tez na distribucnim CD-ROM programu Petr).
+
+2.- Nakopirujte soubor PVEngine.EXE s jeho soubory *.DLL ze slozky BIN
+    do teto slozky SOURCE.
+
+3.- Spustenim ALL.BAT se zahaji generovani sprajtu (lze spoustet tez v kazde
+    slozce samostatne), pri opakovanem spusteni se negeneruji jiz
+    vygenerovane obrazky a sprajty.
+
+Pro jednotlive sprajty jsou ve slozkach pripravene soubory INI. Otevrenim
+souboru INI programem POVRay lze sprajt generovat samostatne. Pri generovani
+sprajtu vytvori POVRay jednotlive obrazky sprajtu. Programem Pov2Spr.exe
+(ktery je umisten ve slozce Source) jsou tyto obrazky zkonvertovany na sprajt.
+Vyznam parametru programu Pov2Spr se vypise spustenim programu Pov2Spr bez
+parametru. Pri pouziti programu je nutne zadani vsech parametru.

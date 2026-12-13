@@ -6,10 +6,10 @@ public/petr-player.js
 *.log
 
 # knihovna Petra (velké binární soubory, jen ke čtení)
-assets/
+#assets/
 
 # převedené programy a dočasné soubory
-*-web/
+#*-web/
 .vite/
 .DS_Store
 Thumbs.db

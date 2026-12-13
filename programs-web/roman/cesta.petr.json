@@ -1,0 +1,2195 @@
+{
+ "version": 1,
+ "name": "Cesta",
+ "global": [
+  {
+   "id": "mxm99ckq-4kfh1xif",
+   "fn": 20001,
+   "children": [
+    {
+     "id": "mxm99ckq-4kfifira",
+     "fn": 20047,
+     "children": [],
+     "name": "Cesta",
+     "value": {
+      "body": [
+       {
+        "id": "mxm99ckq-4kg853cz",
+        "fn": 20001,
+        "children": [
+         {
+          "id": "mxm99ckq-4kg9q5bb",
+          "fn": 20006,
+          "children": [
+           {
+            "id": "mxm99ckq-4kgadnj2",
+            "fn": 20007,
+            "children": [
+             {
+              "id": "mxm99ckq-4kgbuesp",
+              "fn": 20038,
+              "children": [
+               {
+                "id": "mxm99ckq-4kgcpjop",
+                "fn": 20240,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kgdocp5",
+                  "fn": 20385,
+                  "children": []
+                 },
+                 {
+                  "id": "mxm99ckq-4kge0mrq",
+                  "fn": 20044,
+                  "children": [],
+                  "ref": "mxm99ckq-4kfoo1uq"
+                 }
+                ],
+                "exp": true
+               }
+              ],
+              "exp": true
+             }
+            ],
+            "exp": true
+           },
+           {
+            "id": "mxm99ckq-4kgfyfyd",
+            "fn": 20008,
+            "children": [
+             {
+              "id": "mxm99ckq-4kggsb07",
+              "fn": 20060,
+              "children": []
+             },
+             {
+              "id": "mxm99ckq-4kghnbfh",
+              "fn": 20006,
+              "children": [
+               {
+                "id": "mxm99ckq-4kgi7t32",
+                "fn": 20007,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kgjtlte",
+                  "fn": 20036,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kgkwrjr",
+                    "fn": 20240,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kgl72aa",
+                      "fn": 20076,
+                      "children": []
+                     },
+                     {
+                      "id": "mxm99ckq-4kgm55sj",
+                      "fn": 20044,
+                      "children": [],
+                      "ref": "mxm99ckq-4kfn9dqh"
+                     }
+                    ],
+                    "exp": true
+                   },
+                   {
+                    "id": "mxm99ckq-4kgnmsaa",
+                    "fn": 20240,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kgoxx13",
+                      "fn": 20076,
+                      "children": []
+                     },
+                     {
+                      "id": "mxm99ckq-4kgpsej1",
+                      "fn": 20249,
+                      "children": []
+                     }
+                    ],
+                    "exp": true
+                   }
+                  ],
+                  "exp": true
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kgqdt2s",
+                "fn": 20008,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kgr95la",
+                  "fn": 20059,
+                  "children": []
+                 }
+                ],
+                "exp": true
+               }
+              ],
+              "exp": true
+             },
+             {
+              "id": "mxm99ckq-4kgs208p",
+              "fn": 20058,
+              "children": []
+             }
+            ],
+            "exp": true
+           }
+          ],
+          "exp": true
+         },
+         {
+          "id": "mxm99ckq-4kgtl67j",
+          "fn": 20059,
+          "children": []
+         },
+         {
+          "id": "mxm99ckq-4kgulgxi",
+          "fn": 20347,
+          "children": []
+         }
+        ],
+        "off": true,
+        "name": "petrik jde sam"
+       },
+       {
+        "id": "mxm99ckq-4kgv88tc",
+        "fn": 20001,
+        "children": [
+         {
+          "id": "mxm99ckq-4kgwhg01",
+          "fn": 20006,
+          "children": [
+           {
+            "id": "mxm99ckq-4kgxymje",
+            "fn": 20007,
+            "children": [
+             {
+              "id": "mxm99ckq-4kgya1ix",
+              "fn": 20065,
+              "children": []
+             }
+            ],
+            "exp": true
+           },
+           {
+            "id": "mxm99ckq-4kgzmhve",
+            "fn": 20008,
+            "children": [
+             {
+              "id": "mxm99ckq-4kh0tqru",
+              "fn": 20011,
+              "children": [
+               {
+                "id": "mxm99ckq-4kh1lh8r",
+                "fn": 20012,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kh2723z",
+                  "fn": 20347,
+                  "children": []
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kh3occf",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kh4tkj6",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kh50938",
+                    "fn": 20217,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4kh6ekcw",
+                  "fn": 20059,
+                  "children": []
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kh7mqaf",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kh88ia3",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kh9b8ro",
+                    "fn": 20218,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4khauviw",
+                  "fn": 20060,
+                  "children": []
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4khbaoe8",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4khcfjho",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4khdlkge",
+                    "fn": 20219,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4khe7aw6",
+                  "fn": 20002,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4khfys2d",
+                    "fn": 20003,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4khg3ibh",
+                      "fn": 20240,
+                      "children": [
+                       {
+                        "id": "mxm99ckq-4khh2j05",
+                        "fn": 20076,
+                        "children": []
+                       },
+                       {
+                        "id": "mxm99ckq-4khih7vo",
+                        "fn": 20044,
+                        "children": [],
+                        "ref": "mxm99ckq-4kfn9dqh"
+                       }
+                      ],
+                      "exp": true
+                     }
+                    ],
+                    "exp": true
+                   },
+                   {
+                    "id": "mxm99ckq-4khj5d29",
+                    "fn": 20004,
+                    "children": []
+                   },
+                   {
+                    "id": "mxm99ckq-4khkaruq",
+                    "fn": 20005,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4khl43z5",
+                      "fn": 20058,
+                      "children": []
+                     }
+                    ],
+                    "exp": true
+                   }
+                  ],
+                  "exp": true
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4khmpvsk",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4khncimh",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4khox5lt",
+                    "fn": 20220,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4khpbfuz",
+                  "fn": 20061,
+                  "children": []
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4khqupcr",
+                "fn": 20015,
+                "children": []
+               }
+              ],
+              "exp": true
+             }
+            ],
+            "exp": true
+           }
+          ],
+          "exp": true
+         }
+        ],
+        "off": true,
+        "name": "petrik jde s pomoci klavesnice"
+       },
+       {
+        "id": "mxm99ckq-4khr3ss9",
+        "fn": 20001,
+        "children": [
+         {
+          "id": "mxm99ckq-4khsvmxc",
+          "fn": 20006,
+          "children": [
+           {
+            "id": "mxm99ckq-4kht1kv4",
+            "fn": 20007,
+            "children": [
+             {
+              "id": "mxm99ckq-4khunsut",
+              "fn": 20065,
+              "children": []
+             }
+            ],
+            "exp": true
+           },
+           {
+            "id": "mxm99ckq-4khvchm6",
+            "fn": 20008,
+            "children": [
+             {
+              "id": "mxm99ckq-4khwvjrd",
+              "fn": 20011,
+              "children": [
+               {
+                "id": "mxm99ckq-4khxgd4p",
+                "fn": 20012,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4khydj7t",
+                  "fn": 20347,
+                  "children": []
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4khzx0u6",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4ki0gkkt",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4ki1o925",
+                    "fn": 20219,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4ki24mol",
+                  "fn": 20077,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4ki3rk0b",
+                    "fn": 20115,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4ki4speh",
+                  "fn": 20047,
+                  "children": [],
+                  "ref": "mxm99ckq-4kfpa2ki"
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4ki5r83a",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4ki6nywv",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4ki72su5",
+                    "fn": 20218,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4ki80ebo",
+                  "fn": 20077,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4ki9rywz",
+                    "fn": 20113,
+                    "children": []
+                   }
+                  ]
+                 },
+                 {
+                  "id": "mxm99ckq-4kiayma4",
+                  "fn": 20047,
+                  "children": [],
+                  "ref": "mxm99ckq-4kfpa2ki"
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kibs731",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kicw9vt",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kid0q5r",
+                    "fn": 20217,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4kienw6k",
+                  "fn": 20077,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kifr6ox",
+                    "fn": 20117,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4kigo7lz",
+                  "fn": 20047,
+                  "children": [],
+                  "ref": "mxm99ckq-4kfpa2ki"
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kihbw31",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kii8fcp",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kijar2k",
+                    "fn": 20220,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4kiklher",
+                  "fn": 20077,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kilrhp1",
+                    "fn": 20119,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4kimldvo",
+                  "fn": 20047,
+                  "children": [],
+                  "ref": "mxm99ckq-4kfpa2ki"
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kinbqs5",
+                "fn": 20015,
+                "children": []
+               }
+              ],
+              "exp": true
+             }
+            ],
+            "exp": true
+           }
+          ],
+          "exp": true
+         }
+        ],
+        "off": true,
+        "name": "ovladani petrika smery"
+       },
+       {
+        "id": "mxm99ckq-4kiohkyh",
+        "fn": 20001,
+        "children": [
+         {
+          "id": "mxm99ckq-4kiphqdw",
+          "fn": 20006,
+          "children": [
+           {
+            "id": "mxm99ckq-4kiqxjm8",
+            "fn": 20007,
+            "children": [
+             {
+              "id": "mxm99ckq-4kirojv9",
+              "fn": 20065,
+              "children": []
+             }
+            ],
+            "exp": true
+           },
+           {
+            "id": "mxm99ckq-4kiskclf",
+            "fn": 20008,
+            "children": [
+             {
+              "id": "mxm99ckq-4kithrp7",
+              "fn": 20002,
+              "children": [
+               {
+                "id": "mxm99ckq-4kiud8sw",
+                "fn": 20003,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kiv0kei",
+                  "fn": 20124,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kiw6epy",
+                    "fn": 20219,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 }
+                ]
+               },
+               {
+                "id": "mxm99ckq-4kixaiih",
+                "fn": 20004,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kiyxjac",
+                  "fn": 20077,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kizhv0s",
+                    "fn": 20115,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4kj07qy1",
+                  "fn": 20047,
+                  "children": [],
+                  "ref": "mxm99ckq-4kfquhia"
+                 }
+                ]
+               },
+               {
+                "id": "mxm99ckq-4kj1pgvf",
+                "fn": 20005,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kj24gty",
+                  "fn": 20002,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kj3v4xu",
+                    "fn": 20003,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kj4msvu",
+                      "fn": 20124,
+                      "children": [
+                       {
+                        "id": "mxm99ckq-4kj5lhsz",
+                        "fn": 20220,
+                        "children": []
+                       }
+                      ],
+                      "exp": true
+                     }
+                    ]
+                   },
+                   {
+                    "id": "mxm99ckq-4kj642o2",
+                    "fn": 20004,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kj79xqt",
+                      "fn": 20077,
+                      "children": [
+                       {
+                        "id": "mxm99ckq-4kj8iwi9",
+                        "fn": 20119,
+                        "children": []
+                       }
+                      ],
+                      "exp": true
+                     },
+                     {
+                      "id": "mxm99ckq-4kj9x2y9",
+                      "fn": 20047,
+                      "children": [],
+                      "ref": "mxm99ckq-4kfquhia"
+                     }
+                    ]
+                   },
+                   {
+                    "id": "mxm99ckq-4kjaaz6h",
+                    "fn": 20005,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kjb6uv0",
+                      "fn": 20002,
+                      "children": [
+                       {
+                        "id": "mxm99ckq-4kjca3s2",
+                        "fn": 20003,
+                        "children": [
+                         {
+                          "id": "mxm99ckq-4kjdh57v",
+                          "fn": 20124,
+                          "children": [
+                           {
+                            "id": "mxm99ckq-4kjew6hx",
+                            "fn": 20217,
+                            "children": []
+                           }
+                          ],
+                          "exp": true
+                         }
+                        ]
+                       },
+                       {
+                        "id": "mxm99ckq-4kjf4fn4",
+                        "fn": 20004,
+                        "children": [
+                         {
+                          "id": "mxm99ckq-4kjgigll",
+                          "fn": 20077,
+                          "children": [
+                           {
+                            "id": "mxm99ckq-4kjh7brv",
+                            "fn": 20117,
+                            "children": []
+                           }
+                          ],
+                          "exp": true
+                         },
+                         {
+                          "id": "mxm99ckq-4kji6i5b",
+                          "fn": 20047,
+                          "children": [],
+                          "ref": "mxm99ckq-4kfquhia"
+                         }
+                        ]
+                       },
+                       {
+                        "id": "mxm99ckq-4kjjb48n",
+                        "fn": 20005,
+                        "children": [
+                         {
+                          "id": "mxm99ckq-4kjk52fn",
+                          "fn": 20002,
+                          "children": [
+                           {
+                            "id": "mxm99ckq-4kjlcvce",
+                            "fn": 20003,
+                            "children": [
+                             {
+                              "id": "mxm99ckq-4kjmkc05",
+                              "fn": 20124,
+                              "children": [
+                               {
+                                "id": "mxm99ckq-4kjnvbus",
+                                "fn": 20218,
+                                "children": []
+                               }
+                              ],
+                              "exp": true
+                             }
+                            ],
+                            "exp": true
+                           },
+                           {
+                            "id": "mxm99ckq-4kjowt3n",
+                            "fn": 20004,
+                            "children": [
+                             {
+                              "id": "mxm99ckq-4kjpcbnh",
+                              "fn": 20077,
+                              "children": [
+                               {
+                                "id": "mxm99ckq-4kjquppe",
+                                "fn": 20113,
+                                "children": []
+                               }
+                              ],
+                              "exp": true
+                             },
+                             {
+                              "id": "mxm99ckq-4kjrphld",
+                              "fn": 20047,
+                              "children": [],
+                              "ref": "mxm99ckq-4kfquhia"
+                             }
+                            ],
+                            "exp": true
+                           },
+                           {
+                            "id": "mxm99ckq-4kjsh5rj",
+                            "fn": 20005,
+                            "children": [
+                             {
+                              "id": "mxm99ckq-4kjthg6d",
+                              "fn": 20122,
+                              "children": []
+                             }
+                            ],
+                            "exp": true
+                           }
+                          ],
+                          "exp": true
+                         }
+                        ],
+                        "exp": true
+                       }
+                      ],
+                      "exp": true
+                     }
+                    ],
+                    "exp": true
+                   }
+                  ],
+                  "exp": true
+                 }
+                ],
+                "exp": true
+               }
+              ],
+              "exp": true
+             }
+            ],
+            "exp": true
+           }
+          ],
+          "exp": true
+         }
+        ],
+        "off": true,
+        "name": "dalsi zpusob"
+       },
+       {
+        "id": "mxm99ckq-4kjuzvyg",
+        "fn": 20001,
+        "children": [
+         {
+          "id": "mxm99ckq-4kjvkyy1",
+          "fn": 20006,
+          "children": [
+           {
+            "id": "mxm99ckq-4kjw7isz",
+            "fn": 20007,
+            "children": [
+             {
+              "id": "mxm99ckq-4kjxo2fc",
+              "fn": 20038,
+              "children": [
+               {
+                "id": "mxm99ckq-4kjy6v79",
+                "fn": 20036,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kjzc53k",
+                  "fn": 20240,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kk0y7pl",
+                    "fn": 20385,
+                    "children": [],
+                    "ico": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABNklEQVR4nN2X0Q2EIAyGO+otck8+usLt4JuJkzgOF1C0KaUtCJ65Jr8xYuxHKS2Cc+BOYQNnH6vUDP663VBblmV7ro1JAkZofHo/HeBwxJgJoghAmukvAYKjDIAKUQxAICTn2UhwTjNSAaxWBWGJQDcIaw50gShJwiqTEnGWABoZuzMY500A4sToM1OV/AsAzsx9ojnAHop6gB7b8BYAlATXAYSGlOsLBwTeapd6wUxmRENsgQNgD2HjOJ4HPAkgQnIOcxNKgoIjQyQC4Hc1gDi3RwBgiPBecpJO4RIADhivs5ZXOAkjAHzWIG/rC4I2twyA1ZEYhVoAesy6DDClS3AATA0BTg1BGECSsgRDldoVokxZpkWntPTaSrGxL0QQ0/9BDwCn/R+YAfYbTv6jvn5blfuOpC+vndTOw80xFwAAAABJRU5ErkJggg=="
+                   },
+                   {
+                    "id": "mxm99ckq-4kk1zu84",
+                    "fn": 20044,
+                    "children": [],
+                    "ref": "mxm99ckq-4kfoo1uq"
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4kk2fmjz",
+                  "fn": 20124,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kk3yu8g",
+                    "fn": 20210,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 }
+                ],
+                "exp": true
+               }
+              ]
+             }
+            ],
+            "exp": true
+           },
+           {
+            "id": "mxm99ckq-4kk4ivac",
+            "fn": 20008,
+            "children": [
+             {
+              "id": "mxm99ckq-4kk5qhgf",
+              "fn": 20011,
+              "children": [
+               {
+                "id": "mxm99ckq-4kk69gfh",
+                "fn": 20012,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kk7w02i",
+                  "fn": 20065,
+                  "children": []
+                 }
+                ]
+               },
+               {
+                "id": "mxm99ckq-4kk8s5zn",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kk9uc24",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kka7dzh",
+                    "fn": 20124,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kkbyr62",
+                      "fn": 20219,
+                      "children": []
+                     }
+                    ],
+                    "exp": true
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4kkcl2mj",
+                  "fn": 20047,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kkdsett",
+                    "fn": 20043,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kkec4th",
+                      "fn": 20115,
+                      "children": []
+                     }
+                    ],
+                    "exp": true,
+                    "ref": "mxm99ckq-4kg6pauj"
+                   }
+                  ],
+                  "exp": true,
+                  "ref": "mxm99ckq-4kfr0h8g"
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kkfrbfw",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kkgrmz1",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kkhwefc",
+                    "fn": 20124,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kki1e9x",
+                      "fn": 20220,
+                      "children": []
+                     }
+                    ],
+                    "exp": true
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4kkj5icx",
+                  "fn": 20047,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kkkr6tq",
+                    "fn": 20043,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kkl3gm5",
+                      "fn": 20119,
+                      "children": []
+                     }
+                    ],
+                    "exp": true,
+                    "ref": "mxm99ckq-4kg6pauj"
+                   }
+                  ],
+                  "exp": true,
+                  "ref": "mxm99ckq-4kfr0h8g"
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kkmyjll",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kknaims",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kkos2kp",
+                    "fn": 20124,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kkpfcyd",
+                      "fn": 20217,
+                      "children": []
+                     }
+                    ],
+                    "exp": true
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4kkqikh6",
+                  "fn": 20047,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kkr9baa",
+                    "fn": 20043,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kksutdi",
+                      "fn": 20117,
+                      "children": []
+                     }
+                    ],
+                    "exp": true,
+                    "ref": "mxm99ckq-4kg6pauj"
+                   }
+                  ],
+                  "exp": true,
+                  "ref": "mxm99ckq-4kfr0h8g"
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kktwp51",
+                "fn": 20013,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kkufym8",
+                  "fn": 20014,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kkvmipr",
+                    "fn": 20124,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kkwuis4",
+                      "fn": 20218,
+                      "children": []
+                     }
+                    ],
+                    "exp": true
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99ckq-4kkxsdji",
+                  "fn": 20047,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kkyytcz",
+                    "fn": 20043,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kkzecce",
+                      "fn": 20113,
+                      "children": []
+                     }
+                    ],
+                    "exp": true,
+                    "ref": "mxm99ckq-4kg6pauj"
+                   }
+                  ],
+                  "exp": true,
+                  "ref": "mxm99ckq-4kfr0h8g"
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kl0juw8",
+                "fn": 20015,
+                "children": []
+               }
+              ]
+             },
+             {
+              "id": "mxm99ckq-4kl1nd9w",
+              "fn": 20002,
+              "children": [
+               {
+                "id": "mxm99ckq-4kl2398m",
+                "fn": 20003,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kl3adoc",
+                  "fn": 20124,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kl4uggn",
+                    "fn": 20233,
+                    "children": []
+                   }
+                  ],
+                  "exp": true
+                 }
+                ]
+               },
+               {
+                "id": "mxm99ckq-4kl5cwsd",
+                "fn": 20004,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kl6nz3d",
+                  "fn": 20001,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kl727w4",
+                    "fn": 20082,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kl850lg",
+                      "fn": 20078,
+                      "children": []
+                     }
+                    ],
+                    "exp": true
+                   },
+                   {
+                    "id": "mxm99ckq-4kl9htne",
+                    "fn": 20083,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4klafkan",
+                      "fn": 20079,
+                      "children": []
+                     }
+                    ],
+                    "exp": true
+                   },
+                   {
+                    "id": "mxm99ckq-4klb19h1",
+                    "fn": 20081,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4klc6n5z",
+                      "fn": 20077,
+                      "children": []
+                     }
+                    ],
+                    "exp": true
+                   },
+                   {
+                    "id": "mxm99ckq-4kldu4iz",
+                    "fn": 20074,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kle1egh",
+                      "fn": 20065,
+                      "children": []
+                     }
+                    ],
+                    "exp": true
+                   }
+                  ],
+                  "name": "priprava na pozici strely"
+                 },
+                 {
+                  "id": "mxm99ckq-4klfajmi",
+                  "fn": 20247,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4klgki57",
+                    "fn": 20248,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4klhnh9v",
+                      "fn": 20016,
+                      "children": [],
+                      "name": "4"
+                     }
+                    ]
+                   },
+                   {
+                    "id": "mxm99ckq-4kli4gmv",
+                    "fn": 20008,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kljv6h6",
+                      "fn": 20002,
+                      "children": [
+                       {
+                        "id": "mxm99ckq-4klks9u5",
+                        "fn": 20003,
+                        "children": [
+                         {
+                          "id": "mxm99ckq-4kllt23l",
+                          "fn": 20240,
+                          "children": [
+                           {
+                            "id": "mxm99ckq-4klmde6n",
+                            "fn": 20080,
+                            "children": []
+                           },
+                           {
+                            "id": "mxm99ckq-4klny1a8",
+                            "fn": 20044,
+                            "children": [],
+                            "ref": "mxm99ckq-4kfn9dqh"
+                           }
+                          ],
+                          "exp": true
+                         }
+                        ],
+                        "exp": true
+                       },
+                       {
+                        "id": "mxm99ckq-4kloqet1",
+                        "fn": 20004,
+                        "children": [
+                         {
+                          "id": "mxm99ckq-4klp17ea",
+                          "fn": 20009,
+                          "children": []
+                         }
+                        ],
+                        "exp": true
+                       },
+                       {
+                        "id": "mxm99ckq-4klqde8n",
+                        "fn": 20005,
+                        "children": []
+                       }
+                      ]
+                     },
+                     {
+                      "id": "mxm99ckq-4klrkukb",
+                      "fn": 20068,
+                      "children": []
+                     },
+                     {
+                      "id": "mxm99ckq-4klsxawj",
+                      "fn": 20002,
+                      "children": [
+                       {
+                        "id": "mxm99ckq-4kltgyyt",
+                        "fn": 20003,
+                        "children": [
+                         {
+                          "id": "mxm99ckq-4klu1nij",
+                          "fn": 20240,
+                          "children": [
+                           {
+                            "id": "mxm99ckq-4klvvmn4",
+                            "fn": 20386,
+                            "children": []
+                           },
+                           {
+                            "id": "mxm99ckq-4klw4kbz",
+                            "fn": 20044,
+                            "children": [],
+                            "ref": "mxm99ckq-4kfsbc78"
+                           }
+                          ],
+                          "exp": true
+                         }
+                        ],
+                        "exp": true
+                       },
+                       {
+                        "id": "mxm99ckq-4klxdv84",
+                        "fn": 20004,
+                        "children": [
+                         {
+                          "id": "mxm99ckq-4klyy825",
+                          "fn": 20386,
+                          "children": [
+                           {
+                            "id": "mxm99ckq-4klz3k3h",
+                            "fn": 20044,
+                            "children": [],
+                            "ref": "mxm99ckq-4kfki8og"
+                           }
+                          ],
+                          "exp": true
+                         },
+                         {
+                          "id": "mxm99ckq-4km0t6e7",
+                          "fn": 20009,
+                          "children": []
+                         }
+                        ],
+                        "exp": true
+                       },
+                       {
+                        "id": "mxm99ckq-4km1cv8z",
+                        "fn": 20005,
+                        "children": []
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 },
+                 {
+                  "id": "mxm99ckq-4km20bk7",
+                  "fn": 20074,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4km3me04",
+                    "fn": 20066,
+                    "children": []
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "id": "mxm99ckq-4km4elpj",
+                "fn": 20005,
+                "children": []
+               }
+              ]
+             },
+             {
+              "id": "mxm99ckq-4km5ggau",
+              "fn": 20002,
+              "children": [
+               {
+                "id": "mxm99ckq-4km6fkil",
+                "fn": 20003,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4km7timj",
+                  "fn": 20034,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4km8cyl5",
+                    "fn": 20104,
+                    "children": [],
+                    "exp": true
+                   },
+                   {
+                    "id": "mxm99ckq-4km9nctl",
+                    "fn": 20016,
+                    "children": [],
+                    "name": "0.00001"
+                   }
+                  ],
+                  "exp": true
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kma8wnl",
+                "fn": 20004,
+                "children": [
+                 {
+                  "id": "mxm99ckq-4kmbmlz1",
+                  "fn": 20082,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kmclwws",
+                    "fn": 20099,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kmd09cv",
+                      "fn": 20104,
+                      "children": [
+                       {
+                        "id": "mxm99ckq-4kmeha2k",
+                        "fn": 20549,
+                        "children": []
+                       }
+                      ],
+                      "exp": true
+                     }
+                    ]
+                   }
+                  ]
+                 },
+                 {
+                  "id": "mxm99ckq-4kmfg6ti",
+                  "fn": 20083,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kmg10hh",
+                    "fn": 20099,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kmhtprh",
+                      "fn": 20104,
+                      "children": [
+                       {
+                        "id": "mxm99ckq-4kmi6f9e",
+                        "fn": 20550,
+                        "children": []
+                       }
+                      ],
+                      "exp": true
+                     }
+                    ],
+                    "exp": true
+                   }
+                  ]
+                 },
+                 {
+                  "id": "mxm99ckq-4kmj5cqk",
+                  "fn": 20002,
+                  "children": [
+                   {
+                    "id": "mxm99ckq-4kmkk8j6",
+                    "fn": 20003,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kmlx7bv",
+                      "fn": 20240,
+                      "children": [
+                       {
+                        "id": "mxm99ckq-4kmmau9q",
+                        "fn": 20386,
+                        "children": []
+                       },
+                       {
+                        "id": "mxm99ckq-4kmnpodk",
+                        "fn": 20044,
+                        "children": [],
+                        "ref": "mxm99ckq-4kfki8og"
+                       }
+                      ],
+                      "exp": true
+                     }
+                    ],
+                    "exp": true
+                   },
+                   {
+                    "id": "mxm99ckq-4kmo1tgl",
+                    "fn": 20004,
+                    "children": [
+                     {
+                      "id": "mxm99ckq-4kmpl2b3",
+                      "fn": 20386,
+                      "children": [
+                       {
+                        "id": "mxm99ckq-4kmqnq79",
+                        "fn": 20044,
+                        "children": [],
+                        "ref": "mxm99ckq-4kfsbc78"
+                       }
+                      ],
+                      "exp": true
+                     }
+                    ],
+                    "exp": true
+                   },
+                   {
+                    "id": "mxm99ckq-4kmrg7ok",
+                    "fn": 20005,
+                    "children": []
+                   }
+                  ]
+                 }
+                ],
+                "exp": true
+               },
+               {
+                "id": "mxm99ckq-4kmsam1g",
+                "fn": 20005,
+                "children": []
+               }
+              ],
+              "exp": true
+             }
+            ],
+            "exp": true
+           }
+          ]
+         }
+        ],
+        "name": "posledni"
+       }
+      ],
+      "locals": [
+       {
+        "id": "mxm99ckq-4kfu9l9v",
+        "fn": 20053,
+        "children": [
+         {
+          "id": "mxm99ckq-4kfvczv3",
+          "fn": 20244,
+          "children": [],
+          "role": "params"
+         }
+        ],
+        "exp": true,
+        "role": "in"
+       },
+       {
+        "id": "mxm99ckq-4kfwyg97",
+        "fn": 20054,
+        "children": [
+         {
+          "id": "mxm99ckq-4kfxzpw0",
+          "fn": 20245,
+          "children": [],
+          "role": "retcode"
+         }
+        ],
+        "exp": true,
+        "role": "out"
+       }
+      ]
+     },
+     "ico": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA20lEQVR4nO2WPQ6DMAxGfSUmth6BtQdizGGYczoqkJwmwuTvi0NRifTBEIk82c4TZIxZrwxtj9jS3ncA1lox2vu/ARD0hMilywwE/fAO99cyUXVSM0GuFN7hHN5DAFItcQDrXoxv5jkNMIxL8K4C4F5IALx3drgPcAZR4IEjAPcMaUGRB6Tyt6gA7AFkBoo9IAVtQbYHpHvazQMxdXbxQApgG04VgNwZqAVo8j/AABw1D8SuIVKBJh5QBXg8cAsPqAFcPgO5HkAAmngABVD5H3g88B8eeL8ITuz7H8TZti8WMl0QAAAAAElFTkSuQmCC",
+     "role": "main"
+    },
+    {
+     "id": "mxm99ckq-4kfjiryb",
+     "fn": 20048,
+     "children": [],
+     "role": "map",
+     "value": {
+      "w": 12,
+      "h": 10,
+      "cells": [
+       null,
+       null,
+       null,
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       null,
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfoo1uq",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       null,
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh",
+       null,
+       "mxm99ckq-4kfn9dqh"
+      ],
+      "params": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "mxm99ckq-4kfki8og",
+     "fn": 20044,
+     "children": [],
+     "name": "prázdné políčko",
+     "role": "empty",
+     "value": null
+    },
+    {
+     "id": "mxm99ckq-4kfl11ht",
+     "fn": 20049,
+     "children": [],
+     "name": "Petřík",
+     "role": "peter",
+     "value": {
+      "faze": 5,
+      "klid": 1,
+      "smer": 4,
+      "w": 32,
+      "h": 32,
+      "delay": 55,
+      "kroku": 8,
+      "level": 1000,
+      "frames": [
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAy0lEQVR4nOWXUQ7DIAxDuU/v/8HpPG2jKqQdSYkD02YpP42KHwFCm5IiVLqTowhCOWdYcr8NsBvJ3PQqLAV4xieAcIieeVglLh0VUSFGAGgQo+Y0CC8APF2SYQ5PFcZm+47zs38BuNLUJWhUhnCdhGWzdwFUr61rRmU3us3vQuw3YsCteByx1gSdCDKXM67zQHrFlwBQINqyagD0ZZBrbQGgVeH8mWXbhOEA9thKOHTMdBsMonqNp61UkCxdELP+DzSIsGpA9HsttPEeIZpKvcnyQrMAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0UlEQVR4nOWWWQ7DIAxEuU+Oyok4nau0IDYnEDw2VTuSf0DJPGyzODcQFXoyBxE1CiHQzNxvAySjds48C1sBzrgCUIe4M1fLBOs4EBRiBQAGsWoOg5ACkOSURJiTJAtrq/1EP/YvAJxMS1Ap/kK0E7atXgRQfLbvMIrdKDZ/CpFuRIVbMW+x2oRuQsm8XXE5T+Te8SUAEIg+tSMIaBm4WptloX9mzTWiCcBcHDEEyqs8FgMo7kV8jnnv2YAeRlfP8aTWvC6dAUTZlIrHce4JlNkLtS5BIX7WSjwAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAy0lEQVR4nOWXUQ7DIAxDuU/v/8HpPG2jKqQdSYkD02YpP42KHwFCm5IiVLqTowhCOWdYcr8NsBvJ3PQqLAV4xieAcIieeVglLh0VUSFGAGgQo+Y0CC8APF2SYQ5PFcZm+47zs38BuNLUJWhUhnCdhGWzdwFUr61rRmU3us3vQuw3YsCteByx1gSdCDKXM67zQHrFlwBQINqyagD0ZZBrbQGgVeH8mWXbhOEA9thKOHTMdBsMonqNp61UkCxdELP+DzSIsGpA9HsttPEeIZpKvcnyQrMAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAz0lEQVR4nOWWaw6DIBCEvY9H5UScbppaiCsKLuysNO0k80ci8/HeZbkRhHraKEKhGCM0bb8NkIPKtsdnYSrA2zUAd4hWuNtMXCbeiAoxAkCDGA2nQVgBYLklGeGwzMLYaD8+f/sXgCs9ugQHpS5MJ2Ha6E0A4rd5l1HajebwXoj8Ijq8ivsRO4agYafwcsSyHVg2fwkABUIf7rIMcq21ALRZOJdZug3oCtDnNdmgfbTroIkKIUC6ViHDo0TPYSVACwLs6rgFUTMtXEJorO3vBfadR1fl1/pVAAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAy0lEQVR4nOWXUQ7DIAxDuU/v/8HpPG2jKqQdSYkD02YpP42KHwFCm5IiVLqTowhCOWdYcr8NsBvJ3PQqLAV4xieAcIieeVglLh0VUSFGAGgQo+Y0CC8APF2SYQ5PFcZm+47zs38BuNLUJWhUhnCdhGWzdwFUr61rRmU3us3vQuw3YsCteByx1gSdCDKXM67zQHrFlwBQINqyagD0ZZBrbQGgVeH8mWXbhOEA9thKOHTMdBsMonqNp61UkCxdELP+DzSIsGpA9HsttPEeIZpKvcnyQrMAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA00lEQVR4nO2WUQ7EIAhEvQ/3//B0NJvdTYQFHCtqmuwkfDSlzFOobSmOuJGXM5I3JFaqtZrF0bznA3jFrZytu7AVwIJYChAZeGrvLwOIpO8vgRhRSjtmAFIgjgLMmvPsm/EHeDzA1/zYIKYczUdXfxci1RwFaU2XfRFfV9pImrII+WzCarVBL+wam8yjhg2bW9uLhvcPAQFgvcUg4J+V30lG+hoFsV8bEn2K2ABxe0gATIi4DbkS6kSC/MF8yxq0tMPIm+IeQBrEcYCiptebYiTH0gWsUv/nIo5ZzgAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0ElEQVR4nO2VUQ7EIAhEvY9H9USezk2z3QTMgFJQ02Qn4aOBOk/QNiVBjUiqsdSZ1DrVWuHis3XvB5AWRzVbu7AVAEEsBdAMJNH8MgBNfX4JhEUh4/AAhEAcBfCaN+/N+AO8HuBnfuwghnyaj+7+KUSo+SwINV32R7yeeiNu2ljwd527RQajQB3aZo4GNg0RBSCNzNSF8WxtEFPmPYrW1jFE9t6IfC8iz1U3dwJ8DTIL3tI8CKcuk1IKDFqDOxMkBEHz+GQEQ2g6DpDuLj257x9Mv5bJc39ciAAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA00lEQVR4nO2WUQ7EIAhEvQ/3//B0NJvdTYQFHCtqmuwkfDSlzFOobSmOuJGXM5I3JFaqtZrF0bznA3jFrZytu7AVwIJYChAZeGrvLwOIpO8vgRhRSjtmAFIgjgLMmvPsm/EHeDzA1/zYIKYczUdXfxci1RwFaU2XfRFfV9pImrII+WzCarVBL+wam8yjhg2bW9uLhvcPAQFgvcUg4J+V30lG+hoFsV8bEn2K2ABxe0gATIi4DbkS6kSC/MF8yxq0tMPIm+IeQBrEcYCiptebYiTH0gWsUv/nIo5ZzgAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAzUlEQVR4nO2VUQrEIAxEex+P6ok8XZalLagkcTRJpdCBfBRT52miHocgqiTlzORNiTqVUtjJ0bz3A0iTczmP7sKjABxEKIBmIKkeDwPQ1I+HQMzIpRwWABeIrQBWc7KejA/g9QC3+bZGdLmat65+FcLVHAWpTcNexP9Xb9SaUhPtv8bVcgaj4ASb30+rtLpVAKg8yPauQsD9gdcWh1hsTqSuWiTriUjXJNqWauZmgBrijLY8aRAOGnVzzpm4CL2G+8k5ALP5DECo+HvBRz9ECZS5QA0o6gAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA00lEQVR4nO2WUQ7EIAhEvQ/3//B0NJvdTYQFHCtqmuwkfDSlzFOobSmOuJGXM5I3JFaqtZrF0bznA3jFrZytu7AVwIJYChAZeGrvLwOIpO8vgRhRSjtmAFIgjgLMmvPsm/EHeDzA1/zYIKYczUdXfxci1RwFaU2XfRFfV9pImrII+WzCarVBL+wam8yjhg2bW9uLhvcPAQFgvcUg4J+V30lG+hoFsV8bEn2K2ABxe0gATIi4DbkS6kSC/MF8yxq0tMPIm+IeQBrEcYCiptebYiTH0gWsUv/nIo5ZzgAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0UlEQVR4nNWXQQrEIAxFvc/cf+HpMnRKikqijf8HmUAWEvA9o7VtKUBIE5EaJcSIN7UjArVWroAFV8isdkSADr8mtCCaqQIzeHrrTcIiaAK7cIrADpwqgQgIug0onNCFfrJrvKP1vwJxVJYA4AI/CcdWbwoEfXiX0cbpo8EfiSCY/hrWJljZQ9saWUCk/HKEjx1IkNAjcFjAa/9cAJbwV78SIB3GuYB3CFsxUOIjd/rbsNoaQhdUIpbpl5H3NUwDWmAPSmw3Bk8RGP982vGY0fm/zotGo0R55xQAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA1UlEQVR4nNWWUQrEMAgFc58eNSfK6Vy6i8UUa6o+CSv4UYTMxNi0rSWCRHhqkCAl3tS2CIwxsAIanCFWbYsAHH4uqEE4SwUseHnrVcIiYAJROEQgAodKZAQoewxZOKAL82Lnc0TrfwX8qCqBhEv6Tdi2e1XA6YO7jALTB4NfEk4w/DPMTdByhsoaWICoffMOv3egQIJHYLOAdQSFEs+7XwmAhnEtoA2ilEpKHPRL+xisrgC6wBK+hN0H1p8v77D3PmUaKuFvbj4JB7V9lrCyFB6R8qzzAXwsN0nTt+hiAAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0UlEQVR4nNWXQQrEIAxFvc/cf+HpMnRKikqijf8HmUAWEvA9o7VtKUBIE5EaJcSIN7UjArVWroAFV8isdkSADr8mtCCaqQIzeHrrTcIiaAK7cIrADpwqgQgIug0onNCFfrJrvKP1vwJxVJYA4AI/CcdWbwoEfXiX0cbpo8EfiSCY/hrWJljZQ9saWUCk/HKEjx1IkNAjcFjAa/9cAJbwV78SIB3GuYB3CFsxUOIjd/rbsNoaQhdUIpbpl5H3NUwDWmAPSmw3Bk8RGP982vGY0fm/zotGo0R55xQAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAzklEQVR4nNWWYQ6AIAhGvU9H9USejmaNZo4w4DMXGz8am++JZKUUCGrCUoMECfGmtkSglIIVkOAM0WpLBODwuqAE4ZwqoMGnt14kDAIm4IVDBDxwqEREgKLHEIUDunBfrD57tP4rYEfNEgi4hN+EZbsXBYw+uMvIMX0w+CVhBMM/w9wEKe/QtgYWIEpH9vC+AxMkeAQWC0it1+EQCf/uQcP4LKANYCsXlNjozOe3YHQ8gC6whC1h90FdJOcs5qe/4j18dCNCJaT8BK5JIeA7sRI+q1M8ocsAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0UlEQVR4nNWXQQrEIAxFvc/cf+HpMnRKikqijf8HmUAWEvA9o7VtKUBIE5EaJcSIN7UjArVWroAFV8isdkSADr8mtCCaqQIzeHrrTcIiaAK7cIrADpwqgQgIug0onNCFfrJrvKP1vwJxVJYA4AI/CcdWbwoEfXiX0cbpo8EfiSCY/hrWJljZQ9saWUCk/HKEjx1IkNAjcFjAa/9cAJbwV78SIB3GuYB3CFsxUOIjd/rbsNoaQhdUIpbpl5H3NUwDWmAPSmw3Bk8RGP982vGY0fm/zotGo0R55xQAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA5ElEQVR4nN2XWw7EIAhF2Y/7/3B1NB3TxDpcpTxsZkj4Uco9CDUtkdG4s4g4s/gsuTZuG0Ct1Q8giUuJtXHbAELEUeIxeVr1ZxIEMLO0o9eYdELbxEOq94j/PoBXnL0zICU8VxEa2vsvAIvlAizC3PfAa9UvAcYtITTkFlxCgMkLE1eBZApLBV8iyL+7E1Rtf+Itgj4+ruN7IlB8BWCGQH1FIjNHHypqgL6nlhPo50UNcB+mhuQBICq3YgxvSOHmz1twPcv+G7Gw1dO+Cfuk8rwn/oZpAVL/hLYB0PBmoJ5qYiQ7AD/34ytJrOYRAAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA6UlEQVR4nN2WbQ7DIAiGuU+P2hN5OreuI3EUhPLhsr0JfyryPqAxBXCqD8rIc5vPilvzlgG01uIAnDlX2Jq3DCDFXCpMi5d1fxSRAGYqG71F3ISWmad0HzH/fYCoeY/eAa7g8VVCk9b+C8CjWgAlLfwOfK17FYAuMakpr6AKIdy8NHMTSKUx1zCaSHE9nYRusfDn1OEV9DvdfXsqFnMNACflgrACaMEfz80pzMy1CVAIszlFiQAAbEMjLm39jPm4OeHeIMAIwYekhPGf2ve9c4HrM/OQMbx/xTUAzHPfeA2A644ClKqsu6ceYuGKp5vMuiEAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA5ElEQVR4nN2XWw7EIAhF2Y/7/3B1NB3TxDpcpTxsZkj4Uco9CDUtkdG4s4g4s/gsuTZuG0Ct1Q8giUuJtXHbAELEUeIxeVr1ZxIEMLO0o9eYdELbxEOq94j/PoBXnL0zICU8VxEa2vsvAIvlAizC3PfAa9UvAcYtITTkFlxCgMkLE1eBZApLBV8iyL+7E1Rtf+Itgj4+ruN7IlB8BWCGQH1FIjNHHypqgL6nlhPo50UNcB+mhuQBICq3YgxvSOHmz1twPcv+G7Gw1dO+Cfuk8rwn/oZpAVL/hLYB0PBmoJ5qYiQ7AD/34ytJrOYRAAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA5UlEQVR4nN2VYQ7DIAiFuY9H9USezqVLzCzjIQrabCT8acl7H4xRosWoXUTULZtr4ta6YwClFD+AZC4JW+uOAYSYI2Euvq37SwQBaLFt9JaQJnTMPKR7j/nvA3jNq3cHJMHrKUJD7/4LYCX2AgzK3Hfgse6HAPyVUBpyBYcQYPPCzE0gO42lhpsJyu9fJ6DbJnyfOr2TP8d3YsK8feP7rmYAXAcJjXU2lwE4BDbQJ9BDOBZTEx8DECUvQAILZcnkB5D3uQmmYW75FnDRnHOVctmUh/yv+AQCCD/FGiCf0FEAMkwJxQslG413QYiRMAAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA5ElEQVR4nN2XWw7EIAhF2Y/7/3B1NB3TxDpcpTxsZkj4Uco9CDUtkdG4s4g4s/gsuTZuG0Ct1Q8giUuJtXHbAELEUeIxeVr1ZxIEMLO0o9eYdELbxEOq94j/PoBXnL0zICU8VxEa2vsvAIvlAizC3PfAa9UvAcYtITTkFlxCgMkLE1eBZApLBV8iyL+7E1Rtf+Itgj4+ruN7IlB8BWCGQH1FIjNHHypqgL6nlhPo50UNcB+mhuQBICq3YgxvSOHmz1twPcv+G7Gw1dO+Cfuk8rwn/oZpAVL/hLYB0PBmoJ5qYiQ7AD/34ytJrOYRAAAAAElFTkSuQmCC"
+      ]
+     },
+     "ico": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABBUlEQVR4nN2WawrEIAyEc2eP0J+eyBN5jBa3yAY7ah5a2A0MlCqZzzRqKed8WtSGZV5K6aT6oBEKy7wQwrsAMUY/AIo2sXTeqwBozhKAkrhNLoVUA5QkPYBRIHM1gDVQhdQAnuiZiwG88dsAK8LVAyiIbmnG/gvAEnsBeuVg5q5zYNfq/QDtykElRqtfcxLWrhOYo2qoLyNpybkRuqhMTcgXW1SNkEZbVQQwq/bXgD5CYz0AXh0IIDXXAqCGfAD0iHsGEql2ASIeJZ9VgPeKCIA3Un3nBSA6Ht9etQ095S/mboAb4jBr2z9he8qhmOU134aeX3ExgNdcDFAfWvFESLNxlBPpAgVD84skkZ0oAAAAAElFTkSuQmCC"
+    },
+    {
+     "id": "mxm99ckq-4kfmyxfl",
+     "fn": 20049,
+     "children": [],
+     "name": "Lucka",
+     "role": "lucy",
+     "value": {
+      "faze": 1,
+      "klid": 1,
+      "smer": 4,
+      "w": 32,
+      "h": 32,
+      "delay": 55,
+      "kroku": 2,
+      "level": 900,
+      "frames": [
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAp0lEQVR4nO2U7QnAIAxE3cIt3MIt3H8NS6EHqSbaj0RoyUHwn+982obg8Xi+mJRSpRNjrEvAOedKZ4djNS0CYCmlKyDY0C0COIYzAbi6iRZOS0gGVC1Q/XcMqFjAI3v4Bt5baAtc+QroqBTAcMAJWM/AaBXuXscANpYGwNaCmoHA/HbbApMreB8KGUFNTj8qsQx+pAMxQNMCpyLcag3uiqw6scfj+X82BGJFzDWOUJwAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAp0lEQVR4nO2U7QnAIAxE3cIt3MIt3H8NS6EHqSbaj0RoyUHwn+982obg8Xi+mJRSpRNjrEvAOedKZ4djNS0CYCmlKyDY0C0COIYzAbi6iRZOS0gGVC1Q/XcMqFjAI3v4Bt5baAtc+QroqBTAcMAJWM/AaBXuXscANpYGwNaCmoHA/HbbApMreB8KGUFNTj8qsQx+pAMxQNMCpyLcag3uiqw6scfj+X82BGJFzDWOUJwAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAp0lEQVR4nO2U7QnAIAxE3cIt3MIt3H8NS6EHqSbaj0RoyUHwn+982obg8Xi+mJRSpRNjrEvAOedKZ4djNS0CYCmlKyDY0C0COIYzAbi6iRZOS0gGVC1Q/XcMqFjAI3v4Bt5baAtc+QroqBTAcMAJWM/AaBXuXscANpYGwNaCmoHA/HbbApMreB8KGUFNTj8qsQx+pAMxQNMCpyLcag3uiqw6scfj+X82BGJFzDWOUJwAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAp0lEQVR4nO2U7QnAIAxE3cIt3MIt3H8NS6EHqSbaj0RoyUHwn+982obg8Xi+mJRSpRNjrEvAOedKZ4djNS0CYCmlKyDY0C0COIYzAbi6iRZOS0gGVC1Q/XcMqFjAI3v4Bt5baAtc+QroqBTAcMAJWM/AaBXuXscANpYGwNaCmoHA/HbbApMreB8KGUFNTj8qsQx+pAMxQNMCpyLcag3uiqw6scfj+X82BGJFzDWOUJwAAAAASUVORK5CYII="
+      ]
+     },
+     "ico": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABH0lEQVR4nN2WYQ6DMAiFOai38Aj+9ESeyGN06Vw3xEdLwS7LSEhMbXgfWKG073vyODfrPrl327ZE5aHHkXn2zfP8XYB1XeMAyGRg675hAIno8AbkLQA5MA/+Fh8BkINoAE/j4gwAiXcDmA1AhAFcJkGIfAAh+yUA1ycI20vcfQZqSfW8+y8Aj40F0MrBxEN9YFT2cQCZOahELft7OqEyeJA4qkb3MLKWnAuhAeY8hOe2WoSQHxXRD2cTQKk3mHRUX1cqVAVQxZFYbS1dLyTNM4Boj28oA9u96y/oFodZXwHMjYgfpA9UDGBZ9FuRsRH5y5/FwwDZSyCPh2eB9mfILoesFdc9DU9X8cqeEEBU3AxQHqTzQLDdNt6jmNKnaUoPRv8SZpT+dwsAAAAASUVORK5CYII="
+    }
+   ],
+   "exp": true,
+   "name": "základní proměnné a funkce",
+   "role": "root"
+  },
+  {
+   "id": "mxm99ckq-4kfn9dqh",
+   "fn": 20044,
+   "children": [],
+   "name": "Zeď",
+   "value": {
+    "png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAYElEQVR4nO2WMQrAMAzE9Hc/PKUthGwGB+NFwwUyKAiCzRHBmgzvsagl+B+54bdAFMIhUOUVUOAT2JdCbnnG90D3nGc83X+c8QooQPecp/z4HrAPKKCAfcA+oIAC033gAVjYYlvZRBhnAAAAAElFTkSuQmCC"
+   }
+  },
+  {
+   "id": "mxm99ckq-4kfoo1uq",
+   "fn": 20044,
+   "children": [],
+   "name": "Dveře",
+   "value": {
+    "png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA20lEQVR4nO2WPQ6DMAxGfSUmth6BtQdizGGYczoqkJwmwuTvi0NRifTBEIk82c4TZIxZrwxtj9jS3ncA1lox2vu/ARD0hMilywwE/fAO99cyUXVSM0GuFN7hHN5DAFItcQDrXoxv5jkNMIxL8K4C4F5IALx3drgPcAZR4IEjAPcMaUGRB6Tyt6gA7AFkBoo9IAVtQbYHpHvazQMxdXbxQApgG04VgNwZqAVo8j/AABw1D8SuIVKBJh5QBXg8cAsPqAFcPgO5HkAAmngABVD5H3g88B8eeL8ITuz7H8TZti8WMl0QAAAAAElFTkSuQmCC"
+   }
+  },
+  {
+   "id": "mxm99ckq-4kfpa2ki",
+   "fn": 20047,
+   "children": [],
+   "name": "krok",
+   "value": {
+    "body": [
+     {
+      "id": "mxm99ckq-4kmtsez3",
+      "fn": 20002,
+      "children": [
+       {
+        "id": "mxm99ckq-4kmuzq0r",
+        "fn": 20003,
+        "children": [
+         {
+          "id": "mxm99ckq-4kmvggl9",
+          "fn": 20240,
+          "children": [
+           {
+            "id": "mxm99ckq-4kmwhxst",
+            "fn": 20076,
+            "children": []
+           },
+           {
+            "id": "mxm99ckq-4kmxj6po",
+            "fn": 20044,
+            "children": [],
+            "ref": "mxm99ckq-4kfn9dqh"
+           }
+          ],
+          "exp": true
+         }
+        ],
+        "exp": true
+       },
+       {
+        "id": "mxm99ckq-4kmysojg",
+        "fn": 20004,
+        "children": []
+       },
+       {
+        "id": "mxm99ckq-4kmzpbqe",
+        "fn": 20005,
+        "children": [
+         {
+          "id": "mxm99ckq-4kn0rsaa",
+          "fn": 20058,
+          "children": []
+         }
+        ],
+        "exp": true
+       }
+      ],
+      "exp": true
+     }
+    ],
+    "locals": [
+     {
+      "id": "mxm99ckq-4kfzkejm",
+      "fn": 20053,
+      "children": [],
+      "role": "in"
+     },
+     {
+      "id": "mxm99ckq-4kg0wytu",
+      "fn": 20054,
+      "children": [],
+      "role": "out"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mxm99ckq-4kfquhia",
+   "fn": 20047,
+   "children": [],
+   "name": "krok upgrade",
+   "value": {
+    "body": [
+     {
+      "id": "mxm99ckq-4kn1nuvn",
+      "fn": 20002,
+      "children": [
+       {
+        "id": "mxm99ckq-4kn2uo93",
+        "fn": 20003,
+        "children": [
+         {
+          "id": "mxm99ckq-4kn314te",
+          "fn": 20240,
+          "children": [
+           {
+            "id": "mxm99ckq-4kn43ums",
+            "fn": 20076,
+            "children": []
+           },
+           {
+            "id": "mxm99ckq-4kn5w3z7",
+            "fn": 20044,
+            "children": [],
+            "ref": "mxm99ckq-4kfn9dqh"
+           }
+          ],
+          "exp": true
+         }
+        ],
+        "exp": true
+       },
+       {
+        "id": "mxm99ckq-4kn6ded6",
+        "fn": 20004,
+        "children": []
+       },
+       {
+        "id": "mxm99ckq-4kn7s2g3",
+        "fn": 20005,
+        "children": [
+         {
+          "id": "mxm99ckq-4kn85fzg",
+          "fn": 20058,
+          "children": []
+         }
+        ],
+        "exp": true
+       }
+      ],
+      "exp": true
+     }
+    ],
+    "locals": [
+     {
+      "id": "mxm99ckq-4kg2w0ix",
+      "fn": 20053,
+      "children": [],
+      "role": "in"
+     },
+     {
+      "id": "mxm99ckq-4kg3adeq",
+      "fn": 20054,
+      "children": [],
+      "role": "out"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mxm99ckq-4kfr0h8g",
+   "fn": 20047,
+   "children": [],
+   "name": "krok s bonusem",
+   "value": {
+    "body": [
+     {
+      "id": "mxm99ckq-4kn9g342",
+      "fn": 20002,
+      "children": [
+       {
+        "id": "mxm99ckq-4knalwlp",
+        "fn": 20003,
+        "children": [
+         {
+          "id": "mxm99ckq-4knbeqth",
+          "fn": 20029,
+          "children": [
+           {
+            "id": "mxm99ckq-4knclon2",
+            "fn": 20077,
+            "children": [],
+            "exp": true
+           },
+           {
+            "id": "mxm99ckq-4kndeavz",
+            "fn": 20043,
+            "children": [],
+            "ref": "mxm99ckq-4kg6pauj"
+           }
+          ],
+          "exp": true
+         }
+        ],
+        "exp": true
+       },
+       {
+        "id": "mxm99ckq-4kne61u4",
+        "fn": 20004,
+        "children": [
+         {
+          "id": "mxm99ckq-4knflaa7",
+          "fn": 20002,
+          "children": [
+           {
+            "id": "mxm99ckq-4kngtqx6",
+            "fn": 20003,
+            "children": [
+             {
+              "id": "mxm99ckq-4knh0b1o",
+              "fn": 20240,
+              "children": [
+               {
+                "id": "mxm99ckq-4kniu8t5",
+                "fn": 20076,
+                "children": []
+               },
+               {
+                "id": "mxm99ckq-4knj2cwk",
+                "fn": 20044,
+                "children": [],
+                "ref": "mxm99ckq-4kfn9dqh"
+               }
+              ],
+              "exp": true
+             }
+            ],
+            "exp": true
+           },
+           {
+            "id": "mxm99ckq-4knkgei9",
+            "fn": 20004,
+            "children": [
+             {
+              "id": "mxm99ckq-4knlv6ox",
+              "fn": 20122,
+              "children": []
+             }
+            ],
+            "exp": true
+           },
+           {
+            "id": "mxm99ckq-4knmzwof",
+            "fn": 20005,
+            "children": [
+             {
+              "id": "mxm99ckq-4knnnggf",
+              "fn": 20058,
+              "children": []
+             }
+            ],
+            "exp": true
+           }
+          ],
+          "exp": true
+         }
+        ],
+        "exp": true
+       },
+       {
+        "id": "mxm99ckq-4kno1vee",
+        "fn": 20005,
+        "children": [
+         {
+          "id": "mxm99ckq-4knpgwm3",
+          "fn": 20077,
+          "children": [
+           {
+            "id": "mxm99ckq-4knqgf25",
+            "fn": 20043,
+            "children": [],
+            "ref": "mxm99ckq-4kg6pauj"
+           }
+          ],
+          "exp": true
+         },
+         {
+          "id": "mxm99ckq-4knrtm1v",
+          "fn": 20122,
+          "children": []
+         },
+         {
+          "id": "mxm99ckq-4knsa6ho",
+          "fn": 20122,
+          "children": []
+         }
+        ],
+        "exp": true
+       }
+      ],
+      "exp": true
+     }
+    ],
+    "locals": [
+     {
+      "id": "mxm99ckq-4kg5hs45",
+      "fn": 20053,
+      "children": [
+       {
+        "id": "mxm99ckq-4kg6pauj",
+        "fn": 20043,
+        "children": [],
+        "name": "pozadovany smer",
+        "value": 0
+       }
+      ],
+      "exp": true,
+      "role": "in"
+     },
+     {
+      "id": "mxm99ckq-4kg7r0ka",
+      "fn": 20054,
+      "children": [],
+      "role": "out"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mxm99ckq-4kfsbc78",
+   "fn": 20044,
+   "children": [],
+   "name": "prisera",
+   "value": {
+    "png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAyUlEQVR4nO3XAQqFIAwGYO9/GY/TcYw0QcK5f5tLg4j1Hmn7v1cJvRDS4i3vjkUVf4AGEA6+XABIsBQCAzThCAICWMJNAGswgiABM8O3AFCILsAjnEJIACmFXKOAOmc4TwPgGrfjLEIKKI1KcYB2ng5ANNcAoGcBBaC3wAUgRbDhGoDbcvw04Dozny0ccwfU40OEFdA2b0OeoSRCvAo6jdFf3D2uAfQ+4Xs+4wqow0SAt5bi3gAOQY1zPcQvpWgTS+3x1yzeXxbVCd5YgkWCihezAAAAAElFTkSuQmCC"
+   }
+  }
+ ]
+}

@@ -1,0 +1,614 @@
+{
+ "version": 1,
+ "name": "zahrádka s podmínkou",
+ "global": [
+  {
+   "id": "mxm99due-4sf807wc",
+   "fn": 20001,
+   "children": [
+    {
+     "id": "mxm99due-4sf9d2v4",
+     "fn": 20047,
+     "children": [],
+     "exp": true,
+     "name": "zahrádka s podmínkou",
+     "value": {
+      "body": [
+       {
+        "id": "mxm99due-4sfkhhu8",
+        "fn": 20402,
+        "children": [],
+        "lock": true,
+        "name": "zahrádka s podmínkou"
+       },
+       {
+        "id": "mxm99due-4sflyb72",
+        "fn": 20402,
+        "children": [
+         {
+          "id": "mxm99due-4sfm3byt",
+          "fn": 20402,
+          "children": [],
+          "name": "Nyní máme opačný úkol než v předešlé lekci. Musíme růže"
+         },
+         {
+          "id": "mxm99due-4sfnp0u8",
+          "fn": 20402,
+          "children": [],
+          "name": "ze zahrádky opět otrhat. Na rozdíl od předcházející lekce"
+         },
+         {
+          "id": "mxm99due-4sfou2x0",
+          "fn": 20402,
+          "children": [],
+          "exp": true,
+          "name": "použijeme jiný typ cyklu - podmíněný cyklus. Příkazy v cyklu"
+         },
+         {
+          "id": "mxm99due-4sfpukpp",
+          "fn": 20402,
+          "children": [],
+          "name": "jsou opakovány do té doby, dokud je podmínka cyklu splněna."
+         },
+         {
+          "id": "mxm99due-4sfqxcs1",
+          "fn": 20402,
+          "children": [],
+          "name": "V podmínce cyklu budeme testovat, zda je před Petrem růže."
+         },
+         {
+          "id": "mxm99due-4sfrl2ol",
+          "fn": 20402,
+          "children": [],
+          "exp": true,
+          "name": "K tomu použijeme opět příkaz pro položení předmětu, neboť může"
+         },
+         {
+          "id": "mxm99due-4sfsq642",
+          "fn": 20402,
+          "children": [],
+          "name": "mít i obrácenou funkci - zjištění předmětu před Petrem."
+         }
+        ],
+        "exp": true,
+        "name": "===================================================="
+       },
+       {
+        "id": "mxm99due-4sftq3rj",
+        "fn": 20402,
+        "children": [
+         {
+          "id": "mxm99due-4sfuldjq",
+          "fn": 20006,
+          "children": [
+           {
+            "id": "mxm99due-4sfv25tm",
+            "fn": 20007,
+            "children": []
+           },
+           {
+            "id": "mxm99due-4sfwmzjq",
+            "fn": 20008,
+            "children": []
+           }
+          ],
+          "lock": true
+         },
+         {
+          "id": "mxm99due-4sfxeyi7",
+          "fn": 20058,
+          "children": [],
+          "lock": true
+         },
+         {
+          "id": "mxm99due-4sfyu66q",
+          "fn": 20059,
+          "children": [],
+          "lock": true
+         },
+         {
+          "id": "mxm99due-4sfzytn5",
+          "fn": 20240,
+          "children": [],
+          "lock": true
+         },
+         {
+          "id": "mxm99due-4sg0pnr1",
+          "fn": 20076,
+          "children": [],
+          "lock": true
+         },
+         {
+          "id": "mxm99due-4sg1varh",
+          "fn": 20044,
+          "children": [],
+          "lock": true,
+          "ref": "mxm99due-4sferbam"
+         },
+         {
+          "id": "mxm99due-4sg2tgk4",
+          "fn": 20044,
+          "children": [],
+          "lock": true,
+          "ref": "mxm99due-4sfb3yu4"
+         },
+         {
+          "id": "mxm99due-4sg3lbph",
+          "fn": 20347,
+          "children": [],
+          "lock": true
+         }
+        ],
+        "name": "Zde naleznete všechny potřebné prvky pro program..."
+       },
+       {
+        "id": "mxm99due-4sg4u4lc",
+        "fn": 20001,
+        "children": [
+         {
+          "id": "mxm99due-4sg5asmz",
+          "fn": 20006,
+          "children": [
+           {
+            "id": "mxm99due-4sg6duid",
+            "fn": 20007,
+            "children": [
+             {
+              "id": "mxm99due-4sg7o13r",
+              "fn": 20240,
+              "children": [
+               {
+                "id": "mxm99due-4sg8fsrw",
+                "fn": 20076,
+                "children": []
+               },
+               {
+                "id": "mxm99due-4sg90k8b",
+                "fn": 20044,
+                "children": [],
+                "ref": "mxm99due-4sferbam"
+               }
+              ],
+              "exp": true
+             }
+            ],
+            "exp": true,
+            "name": "dokud platí - strana ještě není posbírána"
+           },
+           {
+            "id": "mxm99due-4sgarh5m",
+            "fn": 20008,
+            "children": [
+             {
+              "id": "mxm99due-4sgbnr3s",
+              "fn": 20006,
+              "children": [
+               {
+                "id": "mxm99due-4sgcteql",
+                "fn": 20007,
+                "children": [
+                 {
+                  "id": "mxm99due-4sgd21sr",
+                  "fn": 20240,
+                  "children": [
+                   {
+                    "id": "mxm99due-4sgegylj",
+                    "fn": 20076,
+                    "children": []
+                   },
+                   {
+                    "id": "mxm99due-4sgflkib",
+                    "fn": 20044,
+                    "children": [],
+                    "ref": "mxm99due-4sferbam"
+                   }
+                  ],
+                  "exp": true
+                 }
+                ],
+                "exp": true,
+                "name": "dokud je před Petrem nějaká růže"
+               },
+               {
+                "id": "mxm99due-4sgghg39",
+                "fn": 20008,
+                "children": [
+                 {
+                  "id": "mxm99due-4sgh6q6f",
+                  "fn": 20076,
+                  "children": [
+                   {
+                    "id": "mxm99due-4sgivnut",
+                    "fn": 20044,
+                    "children": [],
+                    "ref": "mxm99due-4sfb3yu4"
+                   }
+                  ],
+                  "exp": true
+                 },
+                 {
+                  "id": "mxm99due-4sgj080v",
+                  "fn": 20058,
+                  "children": []
+                 }
+                ],
+                "exp": true
+               }
+              ],
+              "exp": true,
+              "name": "cyklus přes všechna políčka podél jedné strany"
+             },
+             {
+              "id": "mxm99due-4sgkh7mk",
+              "fn": 20059,
+              "children": []
+             }
+            ],
+            "exp": true
+           }
+          ],
+          "exp": true,
+          "name": "cyklus pro všechny 4 strany"
+         },
+         {
+          "id": "mxm99due-4sglr93r",
+          "fn": 20347,
+          "children": []
+         }
+        ],
+        "off": true,
+        "name": "...a zde řešení úkolu"
+       }
+      ],
+      "locals": [
+       {
+        "id": "mxm99due-4sfg99sg",
+        "fn": 20053,
+        "children": [
+         {
+          "id": "mxm99due-4sfh2895",
+          "fn": 20244,
+          "children": [],
+          "role": "params"
+         }
+        ],
+        "exp": true,
+        "role": "in"
+       },
+       {
+        "id": "mxm99due-4sfiks4l",
+        "fn": 20054,
+        "children": [
+         {
+          "id": "mxm99due-4sfjzz39",
+          "fn": 20245,
+          "children": [],
+          "role": "retcode"
+         }
+        ],
+        "exp": true,
+        "role": "out"
+       }
+      ]
+     },
+     "ico": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA5ElEQVR4nO2U7Q2EIAyG2ceBHOgGYhzH6UUDXi39lBh/XF/SaKDhfVrQUlKpFBU8ONYC7wGsHoCe/LEDyi88+UeYEE4AbB4CUQEmzechCIC0aQSAnWcBkLln89n1EaIB3K0u0qURwFk9e77CnXHtcUJ428+ZKZfWD9BfrPZSM+urYYq6rC8tOABxQw5CyQUUQ84JsOsuxNbC6MoAcTGPAGATaOZ0WOYsgATBDby2A1TUBfozc5trXcCV1hZAnvQYQu33QFRy3hKIdXyqeeQuVFRtJXPaHTABOsTyYJh6HSCV+jd9AWGWrCF1bFOKAAAAAElFTkSuQmCC",
+     "role": "main"
+    },
+    {
+     "id": "mxm99due-4sfa6ued",
+     "fn": 20048,
+     "children": [],
+     "role": "map",
+     "value": {
+      "w": 10,
+      "h": 10,
+      "cells": [
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam",
+       "mxm99due-4sferbam"
+      ],
+      "params": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "mxm99due-4sfb3yu4",
+     "fn": 20044,
+     "children": [],
+     "name": "prázdné políčko",
+     "role": "empty",
+     "value": null
+    },
+    {
+     "id": "mxm99due-4sfcuclm",
+     "fn": 20049,
+     "children": [],
+     "name": "Petřík",
+     "role": "peter",
+     "value": {
+      "faze": 5,
+      "klid": 1,
+      "smer": 4,
+      "w": 32,
+      "h": 32,
+      "delay": 55,
+      "kroku": 8,
+      "level": 1000,
+      "frames": [
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAyklEQVR4nOWX4Q6DIAyEeXefiqe7ZRtGqI5WeoVlu6R/bOQ+ChRNSREq3clRBKGcMyy53wbYjWRuehWWAjzjE0A4RM88rBKXjoqoECMANIhRcxqEFwCeLskwh6cKY7N9x/nZvwBcaeoSNCpDuE7Cstm7AKrX1jWjshvd5nch9hsx4FY8jlhrgk4EmcsZ13kgveJLACgQbVk1APoyyLW2ANCqcP7Msm3CcAB7bCUcOma6DQZRvcbTVipIli6IWf8HGkRYNSD6vRbaeA/HvlA9zsl/jwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0UlEQVR4nOWWWQ7DIAxEuXs+ORGnc5UWxOYEgsemakfyDyiZh20W5waiQk/mIKJGIQSamfttgGTUzplnYSvAGVcA6hB35mqZYB0HgkKsAMAgVs1hEFIAkpySCHOSZGFttZ/ox/4FgJNpCSrFX4h2wrbViwCKz/YdRrEbxeZPIdKNqHAr5i1Wm9BNKJm3Ky7nidw7vgQAAtGndgQBLQNXa7Ms9M+suUY0AZiLI4ZAeZXHYgDFvYjPMe89G9DD6Oo5ntSa16UzgCibUvE4zj2BMnsBW2FGoUPf5CgAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAyklEQVR4nOWX4Q6DIAyEeXefiqe7ZRtGqI5WeoVlu6R/bOQ+ChRNSREq3clRBKGcMyy53wbYjWRuehWWAjzjE0A4RM88rBKXjoqoECMANIhRcxqEFwCeLskwh6cKY7N9x/nZvwBcaeoSNCpDuE7Cstm7AKrX1jWjshvd5nch9hsx4FY8jlhrgk4EmcsZ13kgveJLACgQbVk1APoyyLW2ANCqcP7Msm3CcAB7bCUcOma6DQZRvcbTVipIli6IWf8HGkRYNSD6vRbaeA/HvlA9zsl/jwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAz0lEQVR4nOWWXQ6DIBCEvbuPnIjTTVMLcUXBhZ2Vpp1kXiQyH/+7LDeCUE8bRSgUY4Sm7bcBclDZ9vgsTAV4uwbgDtEKd5uJy8QbUSFGAGgQo+E0CCsALLckIxyWWRgb7cfnb/8CcKVHl+Cg1IXpJEwbvQlA/DbvMkq70RzeC5FfRIdXcT9ixxA07BRejli2A8vmLwGgQOjDXZZBrrUWgDYL5zJLtwFdAfq8Jhu0j3YdNFEhBEjXKmR4lOg5rARoQYBdHbcgaqaFSwiNtf29AJzQTNdinNK/AAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAyklEQVR4nOWX4Q6DIAyEeXefiqe7ZRtGqI5WeoVlu6R/bOQ+ChRNSREq3clRBKGcMyy53wbYjWRuehWWAjzjE0A4RM88rBKXjoqoECMANIhRcxqEFwCeLskwh6cKY7N9x/nZvwBcaeoSNCpDuE7Cstm7AKrX1jWjshvd5nch9hsx4FY8jlhrgk4EmcsZ13kgveJLACgQbVk1APoyyLW2ANCqcP7Msm3CcAB7bCUcOma6DQZRvcbTVipIli6IWf8HGkRYNSD6vRbaeA/HvlA9zsl/jwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0klEQVR4nO2WYQ7DIAiFvTun8nQ0y7ZEGOCzoqbJXsKPppT3KdS2FEfcyMsZyRsSK9VazeJo3vMBvOJWztZd2ApgQSwFiAw8tfeXAUTS95dAjCilHTMAKRBHAWbNefbN+AM8HuBrfmwQU47mo6u/C5FqjoK0psu+iK8rbSRNWYR8NmG12qAXdo1N5lHDhs2t7UXD+4eAALDeYhDwz8rvJCN9jYLYrw2JPkVsgLg9JAAmRNyGXAl1IkH+YL5lDVraYeRNcQ8gDeI4QFHT600xkmPpAtWkBc7i25abAAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0ElEQVR4nO2VUQ7EIAhEvbufnsjTuWm2m4AZUApqmuwkfDRQ5wnapiSoEUk1ljqTWqdaK1x8tu79ANLiqGZrF7YCIIilAJqBJJpfBqCpzy+BsChkHB6AEIijAF7z5r0Zf4DXA/zMjx3EkE/z0d0/hQg1nwWhpsv+iNdTb8RNGwv+rnO3yGAUqEPbzNHApiGiAKSRmbownq0NYsq8R9HaOobI3huR70XkuermToCvQWbBW5oH4dRlUkqBQWtwZ4KEIGgen4xgCE3HAdLdpSf3/QN2EZyheDZ8xwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0klEQVR4nO2WYQ7DIAiFvTun8nQ0y7ZEGOCzoqbJXsKPppT3KdS2FEfcyMsZyRsSK9VazeJo3vMBvOJWztZd2ApgQSwFiAw8tfeXAUTS95dAjCilHTMAKRBHAWbNefbN+AM8HuBrfmwQU47mo6u/C5FqjoK0psu+iK8rbSRNWYR8NmG12qAXdo1N5lHDhs2t7UXD+4eAALDeYhDwz8rvJCN9jYLYrw2JPkVsgLg9JAAmRNyGXAl1IkH+YL5lDVraYeRNcQ8gDeI4QFHT600xkmPpAtWkBc7i25abAAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAzUlEQVR4nO2VQQrFIAxEe3eXnsjT5fNpCypJHE1SKXQgi2LqPE3U4xBElaScmbwpUadSCjs5mvd+AGlyLufRXXgUgIMIBdAMJNXjYQCa+vEQiBm5lMMC4AKxFcBqTtaT8QG8HuA239aILlfz1tWvQriaoyC1adiL+P/qjVpTaqL917hazmAUnGDz+2mVVrcKAJUH2d5VCLg/8NriEIvNidRVi2Q9EemaRNtSzdwMUEOc0ZYnDcJBo27OORMXoddwPzkHYDafAQgVfy/46AdtW5qR75cRkQAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0klEQVR4nO2WYQ7DIAiFvTun8nQ0y7ZEGOCzoqbJXsKPppT3KdS2FEfcyMsZyRsSK9VazeJo3vMBvOJWztZd2ApgQSwFiAw8tfeXAUTS95dAjCilHTMAKRBHAWbNefbN+AM8HuBrfmwQU47mo6u/C5FqjoK0psu+iK8rbSRNWYR8NmG12qAXdo1N5lHDhs2t7UXD+4eAALDeYhDwz8rvJCN9jYLYrw2JPkVsgLg9JAAmRNyGXAl1IkH+YL5lDVraYeRNcQ8gDeI4QFHT600xkmPpAtWkBc7i25abAAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0ElEQVR4nNWXUQrEIAwFvfueytNl6ZYUlUQb3wuygXxIwBmjtW0pQEgTkRolxIg3tSMCtVaugAVXyKx2RIAOvya0IJqpAjN4eutNwiJoArtwisAOnCqBCAi6DSic0IV+smu8o/W/AnFUlgDgAj8Jx1ZvCgR9eJfRxumjwR+JIJj+GtYmWNlD2xpZQKT8coSPHUiQ0CNwWMBr/1wAlvBXvxIgHca5gHcIWzFQ4iN3+tuw2hpCF1QilumXkfc1TANaYA9KbDcGTxEY/3za8ZjR+b+xPkwjmVZ/xwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA1ElEQVR4nNWWQQrEMAhFc/cuc6KczqEzWEyxpuqXMIKLIuS9GJu2tUSQCE8NEqTEm9oWgTEGVkCDM8SqbRGAw88FNQhnqYAFL2+9SlgETCAKhwhE4FCJjABljyELB3RhXux8jmj9r4AfVSWQcEm/Cdt2rwo4fXCXUWD6YPBLwgmGf4a5CVrOUFkDCxC1b97h9w4USPAIbBawjqBQ4nn3KwHQMK4FtEGUUkmJg35pH4PVFUAXWMKXsPvA+vPlHfbep0xDJfzNzSfhoLbPElaWwiNSnnU+Xt88yURgF0sAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0ElEQVR4nNWXUQrEIAwFvfueytNl6ZYUlUQb3wuygXxIwBmjtW0pQEgTkRolxIg3tSMCtVaugAVXyKx2RIAOvya0IJqpAjN4eutNwiJoArtwisAOnCqBCAi6DSic0IV+smu8o/W/AnFUlgDgAj8Jx1ZvCgR9eJfRxumjwR+JIJj+GtYmWNlD2xpZQKT8coSPHUiQ0CNwWMBr/1wAlvBXvxIgHca5gHcIWzFQ4iN3+tuw2hpCF1QilumXkfc1TANaYA9KbDcGTxEY/3za8ZjR+b+xPkwjmVZ/xwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAzklEQVR4nNWW0Q6AIAhF/fce/SK/jmaNZo4w4JqLjYfG5jkiWSkFgpqw1CBBQrypLREopWAFJDhDtNoSATi8LihBOKcKaPDprRcJg4AJeOEQAQ8cKhERoOgxROGALtwXq88erf8K2FGzBAIu4Tdh2e5FAaMP7jJyTB8MfkkYwfDPMDdByju0rYEFiNKRPbzvwAQJHoHFAlLrdThEwr970DA+C2gD2MoFJTY68/ktGB0PoAssYUvYfVAXyTmL+emveA8f3YhQCSk/gWtSCPgOk8VEK4x/eM4AAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA0ElEQVR4nNWXUQrEIAwFvfueytNl6ZYUlUQb3wuygXxIwBmjtW0pQEgTkRolxIg3tSMCtVaugAVXyKx2RIAOvya0IJqpAjN4eutNwiJoArtwisAOnCqBCAi6DSic0IV+smu8o/W/AnFUlgDgAj8Jx1ZvCgR9eJfRxumjwR+JIJj+GtYmWNlD2xpZQKT8coSPHUiQ0CNwWMBr/1wAlvBXvxIgHca5gHcIWzFQ4iN3+tuw2hpCF1QilumXkfc1TANaYA9KbDcGTxEY/3za8ZjR+b+xPkwjmVZ/xwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA40lEQVR4nN2XWw7EIAhF2burcnU0HdPEOlylPGxmSPhRyj0INS2R0biziDiz+Cy5Nm4bQK3VDyCJS4m1cdsAQsRR4jF5WvVnEgQws7Sj15h0QtvEQ6r3iP8+gFecvTMgJTxXERra+y8Ai+UCLMLc98Br1S8Bxi0hNOQWXEKAyQsTV4FkCksFXyLIv7sTVG1/4i2CPj6u43siUHwFYIZAfUUiM0cfKmqAvqeWE+jnRQ1wH6aG5AEgKrdiDG9I4ebPW3A9y/4bsbDV074J+6TyvCf+hmkBUv+EtgHQ8GagnmpiJDsAxbfqC6tAKngAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA6UlEQVR4nN2W3Q7DIAiFefde9ol8OreuI3EUhPLjsp2Em4qcDzSmAE71QRl5bvNZcWveMoDWWhyAM+cKW/OWAaSYS4Vp8bLujyISwExlo7eIm9Ay85TuI+a/DxA179E7wBU8vkpo0tp/AXhUC6Ckhd+Br3WvAtAlJjXlFVQhhJuXZm4CqTTmGkYTKa6nk9AtFv6cOryCfqe7b0/FYq4B4KRcEFYALfjjuTmFmbk2AQphNqcoEQCAbWjEpa2fMR83J9wbBBgh+JCUMP5T+753LnB9Zh4yhvevuAaAee4brwFw3VGAUpV199QDoAaPH4FvrsQAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA40lEQVR4nN2XWw7EIAhF2burcnU0HdPEOlylPGxmSPhRyj0INS2R0biziDiz+Cy5Nm4bQK3VDyCJS4m1cdsAQsRR4jF5WvVnEgQws7Sj15h0QtvEQ6r3iP8+gFecvTMgJTxXERra+y8Ai+UCLMLc98Br1S8Bxi0hNOQWXEKAyQsTV4FkCksFXyLIv7sTVG1/4i2CPj6u43siUHwFYIZAfUUiM0cfKmqAvqeWE+jnRQ1wH6aG5AEgKrdiDG9I4ebPW3A9y/4bsbDV074J+6TyvCf+hmkBUv+EtgHQ8GagnmpiJDsAxbfqC6tAKngAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA5UlEQVR4nN2VUQ4DIQhEubufnsjT2WwTU5cyiIJuWhJ+dsnMg1KWaDFqFxF1y+aauLXuGEApxQ8gmUvC1rpjACHmSJiLb+v+EkEAWmwbvSWkCR0zD+neY/77AF7z6t0BSfB6itDQu/8CWIm9AIMy9x14rPshAH8llIZcwSEE2LwwcxPITmOp4WaC8vvXCei2Cd+nTu/kz/GdmDBv3/i+qxkA10FCY53NZQAOgQ30CfQQjsXUxMcARMkLkMBCWTL5AeR9boJpmFu+BVw051ylXDblIf8rPoEAwk+xBsgndBSADFNC8QLgmZHvjVWpjQAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA40lEQVR4nN2XWw7EIAhF2burcnU0HdPEOlylPGxmSPhRyj0INS2R0biziDiz+Cy5Nm4bQK3VDyCJS4m1cdsAQsRR4jF5WvVnEgQws7Sj15h0QtvEQ6r3iP8+gFecvTMgJTxXERra+y8Ai+UCLMLc98Br1S8Bxi0hNOQWXEKAyQsTV4FkCksFXyLIv7sTVG1/4i2CPj6u43siUHwFYIZAfUUiM0cfKmqAvqeWE+jnRQ1wH6aG5AEgKrdiDG9I4ebPW3A9y/4bsbDV074J+6TyvCf+hmkBUv+EtgHQ8GagnmpiJDsAxbfqC6tAKngAAAAASUVORK5CYII="
+      ]
+     },
+     "ico": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABAklEQVR4nN2Waw6EIAyEe1Bv409PxOncdA3ZBqfQB7jZbTKJEdL5qAWk84txHMdJ/FBKcQlFZN62bc8C8IrTAFopI/MeBUBzpgBw4ja5FdINwEk0gF4gczdANFCF3ACZ0MzNANn4bYAZkeoBFESXPGP/BRCJtQBaOYR56hxYtfo8QLtyUIne6uechLXrDOaoGu7LyFpyaYQuqlATysWyqhFSb6uaAEbV/hjQW2hMA5DVgQBWcy8AasgbgEasGVjk2gWIuJd8VAHZKyYA2Uj1XRaAaL99e9c2zJSfzdMAF8Qe1rJ/wvaUQzHKG74NM7/iZoCsuRmAJ/JDK5kIaTSOciK9AEtx9T5OTPFqAAAAAElFTkSuQmCC"
+    },
+    {
+     "id": "mxm99due-4sfd9cc6",
+     "fn": 20049,
+     "children": [],
+     "name": "Lucka",
+     "role": "lucy",
+     "value": {
+      "faze": 5,
+      "klid": 1,
+      "smer": 4,
+      "w": 32,
+      "h": 32,
+      "delay": 55,
+      "kroku": 4,
+      "level": 1000,
+      "frames": [
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA2UlEQVR4nOWW6w7DIAiFffc+lU/H0nW2B2oUC+KynYQfq4nn4xJZSh0RaOTMRSSUcybN2W8DFCOo/RHRVWDmjCcAYA9mHgnxNpfZV2IaQFMA4DoPaoACIeYlzrwiM4QVgCxD6WFOlio8y5aNAXz7F4CaQlvA5LEjlmVvAviKx8h7J2h9y7Z0/28gF017Lbtn/7mU0rWOIePzfDlAJVzNlwCcvR4BwFZYINBMQkiwUABtbNsRjwEStKBcNhomc6nWw4O/XU17APeBpDkvoQYAIaZVg8R734vefS9txGGCCEb+WAAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA3ElEQVR4nOWWUQ6EMAhEubufPVFPh1nd6kCI2xbEze4k/Nik8ygEJPogBo2chYiVaq3cc/bbAM0I3n6P7FcQ5oInAeAVwjwTYjPX2RtxG8ClACC0H7oBGoTqlzxzQ24ILwB7mjLCnD2vMJetaAP49i8AllJLIBSxIx7L3gXwFcMoeif0+rZtGf5voBfN9VoOz/59KdO5jiHj4/xxACNCzWcg3ABHrUcAsBQeCDSyICy4NICeWJY9pgEIStAuGw2XuQVjDZ5Sihmhw8gyR2lzBEyBwKa8bRwT9ESU2Qo1M1fmAZ4nHwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA2UlEQVR4nOWW6w7DIAiFffc+lU/H0nW2B2oUC+KynYQfq4nn4xJZSh0RaOTMRSSUcybN2W8DFCOo/RHRVWDmjCcAYA9mHgnxNpfZV2IaQFMA4DoPaoACIeYlzrwiM4QVgCxD6WFOlio8y5aNAXz7F4CaQlvA5LEjlmVvAviKx8h7J2h9y7Z0/28gF017Lbtn/7mU0rWOIePzfDlAJVzNlwCcvR4BwFZYINBMQkiwUABtbNsRjwEStKBcNhomc6nWw4O/XU17APeBpDkvoQYAIaZVg8R734vefS9txGGCCEb+WAAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA3UlEQVR4nOWXUQ7DIAxDuXs/ORGny7R2dCbKGDRemDZL/ikSfoGoaVN6IwHNrFEkSqUUGVn7bYAaBGd/OPoUmvCGJwDg7iY8EmIP19Ub/hhAVwBA7YdhgAqh+iUu3JAbwgsgnqZkhIvnFK5V27QBPPsXAEuhV9CIMSOWVe8C+IqXEXsmjObWaUn/NtCDpj+W6dU/NpX0HMdQ8bm+HMDw0nAKwHnXMwB4FR4IDEQIhAoHmPG2Hb4MkOAK6mazdoVr5ZwFrXvCeiHRwmuYBuhBCPtvqQfxyrRwhBjx6H43DwpeHF8hLB4AAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA2UlEQVR4nOWW6w7DIAiFffc+lU/H0nW2B2oUC+KynYQfq4nn4xJZSh0RaOTMRSSUcybN2W8DFCOo/RHRVWDmjCcAYA9mHgnxNpfZV2IaQFMA4DoPaoACIeYlzrwiM4QVgCxD6WFOlio8y5aNAXz7F4CaQlvA5LEjlmVvAviKx8h7J2h9y7Z0/28gF017Lbtn/7mU0rWOIePzfDlAJVzNlwCcvR4BwFZYINBMQkiwUABtbNsRjwEStKBcNhomc6nWw4O/XU17APeBpDkvoQYAIaZVg8R734vefS9txGGCCEb+WAAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA6ElEQVR4nO2WWw4DIQhF2fusytXRmJZIKDAoWDNJSfgSuQfFB4BhyMyKmYmbMhTWWlOTR+OeD0DJEQC9uB6zdRU6AIf4KYAGsRXAE7CMj+eEP1WqK+CYHN8CMWPp7cgC1ECcBEiXnz0Zf4DHA5D4sUYsuZqPVr8KUSoeBeGi+15EgC8h7uP9IOdTS6qFIaI5SlcypMSn3cg0K/5+51cAwPxDhADGD8erLAYR/qzITo4tqy1+XeMTu3RKeoLuFoC3PTQ3LHYHQc4rkWPS0+LgNCaNa41WdhlZXXwHUAZxHABE91pdHInR7AX/UmQrph9MZwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA5klEQVR4nO2VUQ7EIAhEuXs/PZGnc2O2pNQCKx2tabIk8yV1HqCVyIgiwsqJ5IWiNJFzVjfvzXs/AG9eiIqXV3OmdqECSIhHATSIqQCegRVyHTPeq1Q74ES7PgUiEvA4UIAxECsB4PLRm/EHeD0Amy87iEN+zUurvwsx1LwXRJrOexGJLkZSx/vBkp+C1X5fOjpMNJVW1w5h5mHpY3oQQB9ZqAu6+Wm6IYgu8zOI39ZfENtG2I2oG1R5c/XMYYBqwBuxZEvbtVaQOQOklFTJHK0zsLkHIdeNgzH+V2zFcgDau3Tnvn8An7/6/oElyl8AAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA6ElEQVR4nO2WWw4DIQhF2fusytXRmJZIKDAoWDNJSfgSuQfFB4BhyMyKmYmbMhTWWlOTR+OeD0DJEQC9uB6zdRU6AIf4KYAGsRXAE7CMj+eEP1WqK+CYHN8CMWPp7cgC1ECcBEiXnz0Zf4DHA5D4sUYsuZqPVr8KUSoeBeGi+15EgC8h7uP9IOdTS6qFIaI5SlcypMSn3cg0K/5+51cAwPxDhADGD8erLAYR/qzITo4tqy1+XeMTu3RKeoLuFoC3PTQ3LHYHQc4rkWPS0+LgNCaNa41WdhlZXXwHUAZxHABE91pdHInR7AX/UmQrph9MZwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA6klEQVR4nO2W0Q7DIAhF+fc+9ov8OhazERlFiiIzTUZyn6TcI7ZSgE4gi17OSN5QoIhSilrcm/d8ACqOAGjl1ZzULlQADvFTAA0iFcAy6AVfjxl/dql2wAi5ngIxEuHjiAKsgdgJEN5+9Mv4AzwegMy3vYhLruatu5+FWGruBeGmeRMR4GLE1eYHiT8a3O170kEz0YRS13Cb02htM14zuJN+VLcAanunAPR/ClcXbPOvprohpl5OT1st8+OA2BdRC1RZLbXMwwAcgsSPR65Jhc3B+EWn9fM8UVPqNSyLawBh8xGA1NDuhVW1X5cJ+O63TzOXAAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA6ElEQVR4nO2WWw4DIQhF2fusytXRmJZIKDAoWDNJSfgSuQfFB4BhyMyKmYmbMhTWWlOTR+OeD0DJEQC9uB6zdRU6AIf4KYAGsRXAE7CMj+eEP1WqK+CYHN8CMWPp7cgC1ECcBEiXnz0Zf4DHA5D4sUYsuZqPVr8KUSoeBeGi+15EgC8h7uP9IOdTS6qFIaI5SlcypMSn3cg0K/5+51cAwPxDhADGD8erLAYR/qzITo4tqy1+XeMTu3RKeoLuFoC3PTQ3LHYHQc4rkWPS0+LgNCaNa41WdhlZXXwHUAZxHABE91pdHInR7AX/UmQrph9MZwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA50lEQVR4nNWWYQ7DIAhGuXtP5elYtJujFK3IZ7uR8KMh8T3RqkSBYBGeGiTYiJHaIwIpJayABc8Qtkv3CBS4UYLDy0xb8NUCJlwLCAko3CZfiBBhBIbgDYl74UogL0F4GaYF3hEScMONCHahOzmXxH8K+FGrBAIu4T/hsdmbAk4fyDlQJCZ2HwxeJZxg/BugOJwvG3nk1kcJ8iJqCvCe+orev791DFwMqPPnBcISdSDV+hEB0HXcF5AgDZdS0wLbRpyztwxXSxPuwkfCm8sPo9YrGQa0wM2nOardUfgSgeMuP37r9I7/AinqZKyB99YTAAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA7klEQVR4nNWWWw7EIAhF3Xs/XZGrs9FOLcPgA7nWDAkfDYnniC3WOUNEEpoaJKIQI7UtAiEErIAET5Aol94RyHChBIfnndbgqwVEOBcgElC4TO6IOIcRGIJXJN6FM4F0BOZjmBb4hElADRfC2IXm5lQS/ymgR60SMLiYv4RtuxcFlD6QOZAlJt4+GLxIKMH4f4Ds8HvZ0JFbfkqQF1FVIF7Jr+jr+alj4GRBntsFlkuUhVjrRwRA13FfgMIonApNCxyHiyl7x9DqirkLt4Q2YfPgaW19+Hjvv9IMpfCRyUfhkLZziVZSMBw+I6VZ5wQAFlauZ9PksAAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA50lEQVR4nNWWYQ7DIAhGuXtP5elYtJujFK3IZ7uR8KMh8T3RqkSBYBGeGiTYiJHaIwIpJayABc8Qtkv3CBS4UYLDy0xb8NUCJlwLCAko3CZfiBBhBIbgDYl74UogL0F4GaYF3hEScMONCHahOzmXxH8K+FGrBAIu4T/hsdmbAk4fyDlQJCZ2HwxeJZxg/BugOJwvG3nk1kcJ8iJqCvCe+orev791DFwMqPPnBcISdSDV+hEB0HXcF5AgDZdS0wLbRpyztwxXSxPuwkfCm8sPo9YrGQa0wM2nOardUfgSgeMuP37r9I7/AinqZKyB99YTAAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA60lEQVR4nNWWWw7DIAwEuXs+cyJORwVpqUWXh/ECqiV/RJaY4RGDc4YIIjQ1SgQQI7UjAt57rgCCR0jApT0CCQ5KdHiaaQ2+WgDCSwEhQYVjckfEOY7AELwisRdeCMQtMG/DtMA7TAJqOAjjKjQnp5L4TwE9apWAwcX8JxybPRRQ+lD6QJKYOH00eJZQgvlvgOTwe9nIlpsfJcyLqCoQniyv6Of7W+fAxYBlHhXowSkSeaBi6UcESNdxXUBCEFyKTQtclwsxW+egtz3mVfhIaJPWD+Ig933DRC/lZU/xEt7riFQJlFvgLSkG/AXYlly0UopBgwAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA50lEQVR4nNWWYQ7DIAhGuXtP5elYtJujFK3IZ7uR8KMh8T3RqkSBYBGeGiTYiJHaIwIpJayABc8Qtkv3CBS4UYLDy0xb8NUCJlwLCAko3CZfiBBhBIbgDYl74UogL0F4GaYF3hEScMONCHahOzmXxH8K+FGrBAIu4T/hsdmbAk4fyDlQJCZ2HwxeJZxg/BugOJwvG3nk1kcJ8iJqCvCe+orev791DFwMqPPnBcISdSDV+hEB0HXcF5AgDZdS0wLbRpyztwxXSxPuwkfCm8sPo9YrGQa0wM2nOardUfgSgeMuP37r9I7/AinqZKyB99YTAAAAAElFTkSuQmCC",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA9UlEQVR4nN2XWw6FIAxE2burYnUYri+o01IKxeQ26Y/WmVNAxBCMkYqYUWc2l8S1dcsAYozjAMgcCWvrXABSLiOlU8wRQBYuxW9zD4AswgGcCyEhALehh0Eg6Aj5mgsg6Tc7q8wZiE8B1psXAOY1IDXVc++/ACzhC9AoG94HPuu+CUBvgdIpu2ATgll508xVIJ7GXMeXEU00IvO6fX1uz4TX0eMj5shMumaF4Oa1FtYlOsA0IaixaA67fkNQEBGgXFAHkGCgANi2UDXT/YZkgUOkP59nB3fES8iSbmfC6ijOxJBpS1wD4PontAwgkDeDm1NNDYodqwkSKbDyl60AAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA/UlEQVR4nN2WXQ7EIAiEvXsfeyJPx6676lo6gn/YZEl4qXTmgxpS5waDilhRN2wuibfWbQPw3s8DIHMk3FpnAkChjJUuMUcAQbgUz+YWAEGkBhAvAiEAs9HDYBB8QrbmAgh9vs4u8wrEowD7zQuA4TsgNdVz9l8AI2ELoJRN74HHulcB+BEoXbIFVYjKzVtm3gRiaVzrOBnxRBNZ0u1FPJvEhM8npgLNkZn0jByV/w9dECJAR6JP1D0F0Rx0LUE0m19BBIMGgONwuZEhgCDwFdHyHr93JzdiEqqlthOm98J5noQynUvmU8Yu/oprAKlu+MZrAKg7DmAaZt294wUb0q6e+XyiKgAAAABJRU5ErkJggg==",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA9UlEQVR4nN2XWw6FIAxE2burYnUYri+o01IKxeQ26Y/WmVNAxBCMkYqYUWc2l8S1dcsAYozjAMgcCWvrXABSLiOlU8wRQBYuxW9zD4AswgGcCyEhALehh0Eg6Aj5mgsg6Tc7q8wZiE8B1psXAOY1IDXVc++/ACzhC9AoG94HPuu+CUBvgdIpu2ATgll508xVIJ7GXMeXEU00IvO6fX1uz4TX0eMj5shMumaF4Oa1FtYlOsA0IaixaA67fkNQEBGgXFAHkGCgANi2UDXT/YZkgUOkP59nB3fES8iSbmfC6ijOxJBpS1wD4PontAwgkDeDm1NNDYodqwkSKbDyl60AAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA+0lEQVR4nN2VUQ7EIAhEvXs/PZGnc2NTuy4ZkCLYZEn4qezMA11NyRh1CI86s7kkrq3bBlBKWQdA5khYWxcCUFsZKXUxRwBNeBS/zSMAmggHcB2EigDCRg+DQNAJxZoLIPXcnV3mDMSrAPvNBwDzGZCaerL2XwCWiAWYlC3fA691PwWgS6DU5RacQjAnz81cBRJpzHXcjWiiibh0+yN+m1wJv6Mde2De3/jvew/MpG8AQr01cLSVimvSCEAhWAPYNYZYuA0FcQXAcaQ1gC4AjtQ022+XARj3U7AbSBnyFlDRnHNFaTalgf4V4zoH4H4VS4B0QlsBkmJKXHwAx1uybaO0QYoAAAAASUVORK5CYII=",
+       "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA9UlEQVR4nN2XWw6FIAxE2burYnUYri+o01IKxeQ26Y/WmVNAxBCMkYqYUWc2l8S1dcsAYozjAMgcCWvrXABSLiOlU8wRQBYuxW9zD4AswgGcCyEhALehh0Eg6Aj5mgsg6Tc7q8wZiE8B1psXAOY1IDXVc++/ACzhC9AoG94HPuu+CUBvgdIpu2ATgll508xVIJ7GXMeXEU00IvO6fX1uz4TX0eMj5shMumaF4Oa1FtYlOsA0IaixaA67fkNQEBGgXFAHkGCgANi2UDXT/YZkgUOkP59nB3fES8iSbmfC6ijOxJBpS1wD4PontAwgkDeDm1NNDYodqwkSKbDyl60AAAAASUVORK5CYII="
+      ]
+     },
+     "ico": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABEklEQVR4nN2WbQ6DMAiGOai38acn8nQuneuG+NLyYbdFEhKjDe8DIkjbD21d143qhce1YN5z0zR9F2BZljwAMhnYem4YwEa0ewfyEoASmAd/i48AKEE0gKdxcQaAxN0AZgMQaYCQSRCiGEDK/gkg9ArS9hIP90ArKc+zewFEbCyAVg4mnpoDo7LPA8jMQSVa2V8zCZXFg8RRNdzLyFpyLoQWWLAJj2O1CiHfK6I3ZxdAqTfYdNS+r1SoCaCKI7HWPQGAGvIEgGj3dygD2931FbjFYdZnAPMg4o30gcoBzLP+V2QcRPHyF/E0QPEaKOLpXaB9GXLKIevFDW/Dw69440wKICtuBqgX0nkgOG47z1FM5A+12RW6vcHKzgAAAABJRU5ErkJggg=="
+    },
+    {
+     "id": "mxm99due-4sferbam",
+     "fn": 20044,
+     "children": [],
+     "name": "růže",
+     "value": {
+      "png": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA4klEQVR4nO2U0Q3DIAxEs2UH8kCM03FapWqk5HoH2EbQjyhyEgWw3+EL2/ZafH1uz0VRboAbIAmwrz5iOsC5eBgkCqCKuyFaAJek5gAQc7sBetRlxyVA1/Yan+sVEQfAsNguugGkmeyU0POnSBNa3ViXYgUA7HdXXB5oqmSFGAxpS+4cQJWsEI4NA0BlBmBYcDjAEY/OYsovaQCW3L5gyiulsiNNgALB2sDawdaEAAwSqUD1bCzcAkxWe/cYMOwBhPKqHg6A3zx5UgC15/QWLANQfpgOEFGfAhgV/wGAx+3keAOhyUVispSLhAAAAABJRU5ErkJggg=="
+     }
+    }
+   ],
+   "exp": true,
+   "name": "základní proměnné a funkce",
+   "role": "root"
+  }
+ ]
+}
