@@ -1,0 +1,144 @@
+import { defineConfig, type Plugin } from 'vite';
+import fs from 'node:fs';
+import path from 'node:path';
+
+/**
+ * Knihovna Petra (složka assets) se neservíruje kopií, ale přímo z disku.
+ * Cesta se dá změnit proměnnou prostředí PETR_ASSETS, výchozí je ./assets (složka assets v kořeni projektu).
+ *
+ *  /lib/<cesta>        soubor z knihovny (ICO, BMP, JPG, SPR, MAP, NUM, LOG, TXT, WAV, MID)
+ *  /lib-index.json     strom knihovny s českými názvy z ALIASES.INI
+ */
+const ASSETS = path.resolve(process.env.PETR_ASSETS ?? path.join(__dirname, 'assets'));
+
+const cp1250 = new TextDecoder('windows-1250');
+
+interface LibNode {
+  n: string; // zobrazovaný název
+  p: string; // cesta relativně k assets
+  d?: 1; // složka
+  i?: string; // ikona (cesta k .ICO)
+  c?: LibNode[];
+}
+
+/** Načte ALIASES.INI (sekce [LANGID 5] = čeština, fallback angličtina). */
+function readAliases(dir: string): Record<string, string> {
+  const file = fs.readdirSync(dir).find((f) => f.toUpperCase() === 'ALIASES.INI');
+  if (!file) return {};
+  const text = cp1250.decode(fs.readFileSync(path.join(dir, file)));
+  const sections: Record<string, Record<string, string>> = {};
+  let cur = '';
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line || line.startsWith(';')) continue;
+    const sec = /^\[(.+)\]$/.exec(line);
+    if (sec) {
+      cur = sec[1].toUpperCase();
+      sections[cur] ??= {};
+      continue;
+    }
+    const eq = line.indexOf('=');
+    if (eq > 0 && cur) sections[cur][line.slice(0, eq).trim().toUpperCase()] = line.slice(eq + 1).trim();
+  }
+  return { ...(sections['LANGID 9'] ?? {}), ...(sections['LANGID 5'] ?? {}) };
+}
+
+const DATA_EXT: Record<string, string[]> = {
+  NUMBER: ['.NUM'],
+  BOOL: ['.LOG'],
+  TEXT: ['.TXT'],
+  ICON: ['.ICO'],
+  MAP: ['.MAP'],
+  PICTURE: ['.BMP', '.JPG', '.GIF'],
+  SOUND: ['.WAV', '.MP3'],
+  MUSIC: ['.MID', '.RMI'],
+  SPRITE: ['.SPR'],
+};
+
+function scan(dir: string, rel: string, exts: string[], isIcon: boolean): LibNode[] {
+  let entries: fs.Dirent[];
+  try {
+    entries = fs.readdirSync(dir, { withFileTypes: true });
+  } catch {
+    return [];
+  }
+  const aliases = readAliases(dir);
+  const files = new Map(entries.filter((e) => e.isFile()).map((e) => [e.name.toUpperCase(), e.name]));
+  const folders: LibNode[] = [];
+  const items: LibNode[] = [];
+  for (const e of entries) {
+    const up = e.name.toUpperCase();
+    const p = rel ? `${rel}/${e.name}` : e.name;
+    if (e.isDirectory()) {
+      const c = scan(path.join(dir, e.name), p, exts, isIcon);
+      if (c.length) folders.push({ n: aliases[up] ?? e.name, p, d: 1, c });
+      continue;
+    }
+    const ext = path.extname(up);
+    if (!exts.includes(ext)) continue;
+    const base = up.slice(0, -ext.length);
+    const ico = isIcon ? p : files.get(base + '.ICO');
+    items.push({ n: aliases[up] ?? base.toLowerCase(), p, i: ico ? (isIcon ? p : `${rel ? rel + '/' : ''}${ico}`) : undefined });
+  }
+  const sort = (a: LibNode, b: LibNode) => a.n.localeCompare(b.n, 'cs');
+  return [...folders.sort(sort), ...items.sort(sort)];
+}
+
+function buildIndex() {
+  const out: Record<string, LibNode[]> = {};
+  for (const [folder, exts] of Object.entries(DATA_EXT)) {
+    out[folder] = scan(path.join(ASSETS, folder), folder, exts, folder === 'ICON');
+  }
+  return out;
+}
+
+function petrLibrary(): Plugin {
+  let index: string | null = null;
+  return {
+    name: 'petr-library',
+    configureServer(server) {
+      server.middlewares.use(middleware);
+    },
+    configurePreviewServer(server) {
+      server.middlewares.use(middleware);
+    },
+    // při buildu se vygeneruje index do dist; složku assets je pak potřeba nasadit jako dist/lib
+    generateBundle() {
+      this.emitFile({ type: 'asset', fileName: 'lib-index.json', source: JSON.stringify(buildIndex()) });
+    },
+  };
+
+  function middleware(req: import('node:http').IncomingMessage, res: import('node:http').ServerResponse, next: () => void) {
+    const url = decodeURIComponent((req.url ?? '').split('?')[0]);
+    if (url === '/lib-index.json') {
+      index ??= JSON.stringify(buildIndex());
+      res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.end(index);
+      return;
+    }
+    if (url.startsWith('/lib/')) {
+      const file = path.resolve(ASSETS, url.slice(5));
+      if (!file.startsWith(ASSETS) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
+        res.statusCode = 404;
+        res.end('not found');
+        return;
+      }
+      const ext = path.extname(file).toLowerCase();
+      const types: Record<string, string> = {
+        '.ico': 'image/x-icon', '.bmp': 'image/bmp', '.jpg': 'image/jpeg', '.gif': 'image/gif',
+        '.wav': 'audio/wav', '.mp3': 'audio/mpeg', '.mid': 'audio/midi',
+      };
+      res.setHeader('Content-Type', types[ext] ?? 'application/octet-stream');
+      res.setHeader('Cache-Control', 'max-age=3600');
+      fs.createReadStream(file).pipe(res);
+      return;
+    }
+    next();
+  }
+}
+
+export default defineConfig({
+  plugins: [petrLibrary()],
+  server: { port: 5173 },
+  build: { chunkSizeWarningLimit: 1000 },
+});

@@ -1,0 +1,26 @@
+{
+  "name": "petr-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Webová verze vizuálního programovacího nástroje Petr (Gemtree Peter)",
+  "scripts": {
+    "dev": "npm run build:player && vite",
+    "build": "tsc --noEmit && npm run build:player && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "gen:elements": "python3 scripts/gen-elements.py Peter250src src/data public",
+    "gen:help": "python3 scripts/gen-help.py Peter250src",
+    "build:player": "vite build --config vite.player.config.ts --logLevel warn",
+    "convert": "vite build --config vite.convert.config.ts --logLevel warn && node tools/convert.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/three": "^0.187.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.3.0"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}

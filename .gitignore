@@ -1,0 +1,16 @@
+# závislosti a sestavení
+node_modules/
+dist/
+tools/
+public/petr-player.js
+*.log
+
+# knihovna Petra (velké binární soubory, jen ke čtení)
+assets/
+
+# převedené programy a dočasné soubory
+*-web/
+.vite/
+.DS_Store
+Thumbs.db
+desktop.ini

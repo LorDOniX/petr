@@ -1,0 +1,108 @@
+# Petr ve webu – další etapy
+
+Stav k 10. 12. 2026 a návrh, jak pokračovat. Každá etapa je samostatně použitelná a dá se odevzdat zvlášť.
+Zdroj pravdy pro chování prvků: zdrojáky Petra 2.50 (github.com/Panda381/Peter, složka `Loader/` = běh programu, `Prog*.cpp` / `BufProg.cpp` = editor).
+
+## Hotovo (fáze 1)
+
+- Rozvržení jako v originálu: Společné / Místní proměnné, okno programu uprostřed, Základní prvky + koš, Knihovna.
+- Stromy: přetahování s pravidly z Petra (masky PR_*), čáry, rozbalování, zvýraznění aktivního okna, stavová ikona „=“ (chybí hodnota).
+- Horní lišta: Spustit, Otevřít, Uložit, Zpět/Vpřed, schránka, Smazat, Vybrat vše (rozbalí větve), Zvětšit/Zmenšit, historie editace, Zamknout, Vypnout, Popis, Ikona (+ implicitní), Deklarace, použití, hledání.
+- Editory: číslo, příznak, text, předmět (ikona 32×32 s paletou), plocha, náhled sprajtu, obrázek, zvuk (WAV).
+- Interpret: Petřík a Lucka, řízení programu, výpočty, texty, 2D grafika, klávesnice, myš, konzola, datum a čas, uživatelské funkce s parametry.
+- Formáty: čtení SPR a MAP z knihovny, uložení programu do `.petr.json` + automatické ukládání do prohlížeče.
+
+## Etapa 2 – dotažení editoru (hotovo 9. 12. 2026)
+
+- Výběr více prvků (Ctrl/Shift+klik, Ctrl+A); schránka, mazání, Zamknout a Vypnout pro celý výběr; Zpět vrací hromadnou akci jedním krokem.
+- Kontrola programu před spuštěním (F5): seznam prvků s chybějící hodnotou „=“, neplatných odkazů a nepodporovaných prvků, klik skočí na prvek, lze „Přesto spustit“.
+- Editor obrázků (předmět, ikona prvku, fáze sprajtu): pero, čára, obdélník, kruh, elipsa (i vyplněné), sprej, výplň, kapátko, šířka 1–5, výběr bloku s přesunem/kopií, převrácení a otočení, rastr. Ikony nástrojů z Petra.
+- Editor plochy: přepínače 1–5 a číselné hodnoty 1–3 políček (zobrazení jako v Petrovi), výplň oblasti předmětem, rastr.
+- Editor sprajtu: rozměry, fáze v klidu / pohybu, směry, prodleva, fází na políčko, hladina, úprava každé fáze, náhled pohybu. Upravený sprajt se uloží do programu a použije při běhu.
+- Kontextové menu (pravé tlačítko) s akcemi lišty.
+- Nápověda F1 / „?“ – originální texty nápovědy Petra k vybranému prvku (převod `scripts/gen-help.py` → `public/peter-help.json`), odkazy mezi tématy.
+
+Zbývá z editoru (menší): přetahování více prvků najednou myší, text v editoru obrázků, editor obrázku (velkého) se stejnými nástroji.
+
+## Etapa 3 – rozšíření běhu programu (hotovo 9. 12. 2026)
+
+- **Seznamy**: seznam s počtem položek, indexem a automatickým posunem indexu; proměnné v seznamu jsou pole (i sprajty).
+- **Sprajty** kromě Petříka a Lucky: pozice, směr, viditelnost, pohyb, fáze, stav, posun všech sprajtů, okno (výřez) sprajtů, porovnání; animace v klidu.
+- **Plocha**: nová plocha, kopie výřezu plochy, porovnání ploch, okraj, celá obrazovka.
+- **Obrázky**: výřez z okna (obrázek i předmět), plocha/předmět jako obrázek, převrácení, otočení, zvětšení, maska, záměna barev, šířka pole pro text, porovnání, tisk.
+- **Texty a čas**: blok textu (řádek/pozice začátku a konce), převod na světový a místní čas; úhly 0–315° už fungovaly.
+- **Ladění**: F9 zarážka na příkazu (červená tečka), F8 krokování od začátku, při zastavení se okno programu odsune doprava, právě prováděný příkaz je žlutě zvýrazněný a panel ukazuje hodnoty proměnných.
+  Pokračovat F5, Krok F8, Krok přes Shift+F8, Ven z funkce Ctrl+F8, tlačítko Pozastavit. Zarážky platí jen do zavření stránky.
+
+Zbývá: TRANSPARENT (průhlednost obrázku) zatím nic nedělá, kolize sprajtů jsou jen přes pozice.
+
+## Etapa 4 – zvuk a hudba (hotovo 10. 12. 2026)
+
+1. **Zvuk** přes Web Audio (`src/runtime/audio.ts`) se stejnými pravidly jako Petr: hlasitost, stereo vyvážení, rychlost, počet opakování, přerušení, rozlišovací kód, test, pauza a pozice posledního zvuku.
+2. **Úpravy zvuku**: konverze 8/16 bitů, mono/stereo, 11/22/44 kHz, sloučení, změna rychlosti (i pozpátku), tónový generátor, zjištění bitů, kmitočtu, sterea a délky. Výpočty odpovídají `BufSnd.cpp`.
+3. **Formáty**: WAV PCM, Microsoft ADPCM a IMA ADPCM (vlastní dekodér, ověřený proti ffmpeg), ostatní (MP3) dekóduje prohlížeč. Zvuk jde číst ze souboru i do něj zapisovat.
+4. **Hudba MIDI** (`src/runtime/midi.ts`): vlastní rozbor MID/RMI a jednoduchý syntezátor bez zvukových bank, takže funguje i v exportované hře bez internetu. Přehrát, opakovat, zastavit, pauza, pozice, délka. V detailu hudby je tlačítko Přehrát.
+5. Audio CD v prohlížeči není: test CD vrací „ne“ a příkazy nic nedělají. Směšovač (MIX) není.
+
+Navíc: joystick přes Gamepad API, přesný čas, časy souborů a oprava parametrů funkcí v převzatých programech
+(Petr je předává jako odkaz na proměnnou volané funkce, ne podle pořadí).
+
+Možné vylepšení: věrnější nástroje MIDI pomocí SoundFontu (větší soubory, ale zvuk jako ve Windows).
+
+## Etapa 5 – soubory a import originálních programů (hotovo 9. 12. 2026)
+
+1. **Import původních programů Petra (.exe)**: tlačítko Otevřít přijme i `.exe`. Načte program, ikony, plochy, sprajty, texty (čeština, jinak angličtina), zvuky, hudbu a obrázky.
+2. **Soubory v prohlížeči**: virtuální disk v IndexedDB. Fungují čtení a zápis čísel, textů a příznaků, velikost, posun, kopírování, mazání a seznam souborů. Chybějící soubor si program jednou vyžádá od uživatele. Funguje i dialog (MessageBox) a vlastní kurzor myši.
+3. **Export**: tlačítko „Exportovat hru“ uloží program jako jeden soubor HTML. Vše z knihovny je v něm vložené a otevře se offline v libovolném prohlížeči.
+
+Rozbor 137 ukázkových programů z `programs/`: po etapě 5 šlo spustit celých 74, po etapě 4 už 106 ze 136
+(jeden soubor je jen zavaděč bez programu), po etapě 8 127 ze 136.
+
+## Etapa 6 – 3D grafika (hotovo 12. 12. 2026)
+
+1. **Scéna** (`src/runtime/d3d.ts`): převod `BufD3D.cpp` – rámy s hierarchií (scéna 0, kamera 1, světlo 2), měřítko, rotace v 6 pořadích, posun, klonování se sdílenou geometrií, mazání, připojování, úroveň detailů (LOD), morfování.
+   Objekty: stěna, trojúhelník, krychle, kruh, koule, polokoule, torus, válec, kužel, komolý kužel, rotační objekt z textu, terén z obrázku i z plochy (s úrovní terénu), 2D objekt, statický 2D objekt, 2D obrázek, čočkový odlesk, objekty ze souborů DirectX `.X` (textové i binární, `src/runtime/d3dx.ts`) a z paměťových bloků.
+2. **Vykreslování** (`src/runtime/d3dgl.ts`): vlastní WebGL2 napodobující pevný řetězec Direct3D 8, jak ho používá `D3DX8.CPP` – projekce jako `AktProjMatrix`, osvětlení po vrcholech (bodové, kuželové, směrové světlo, útlum, odlesky), materiály a dědění od rodiče, barvy vrcholů, plynulé i ploché stínování, drátový model, 4 stupně textur se všemi operacemi, adresování a filtry, průhlednost (všechny kombinace zdroje a cíle), alfa test, hloubkový test a zápis, 16 renderovacích skupin s tříděním, mlha (lineární, exponenciální, kvadratická, s korekcí vzdálenosti), pozadí barvou i texturou.
+3. **Okno 3D** leží nad 2D grafikou podle zadané polohy a velikosti (`RecalcD3D`); kreslí se při čekání, čekání na klávesu a u dialogů. Při čekání 0 se čeká na další snímek obrazovky. Uplynulý čas a rychlost renderování se počítají jako v Petrovi.
+4. **Paměťové bloky** (MEMORY_*): vlastní paměť s číselnými adresami jako ukazatele, čtení a zápis všech typů, kopie, porovnání, načtení ze souboru a uložení do souboru, 3D objekt z bloků a bloky z 3D objektu.
+5. **Další prvky**: textura ze souboru (BMP, JPEG na aktuálním offsetu), obrázek ze souboru (čtení, zápis jako BMP), konfigurační soubory INI na virtuálním disku, směšovací zařízení a síťová hra bez skutečného zařízení (hra jde hrát jen na jednom počítači).
+6. Opraveno: číselné konstanty v šestnáctkovém (`$10000`) a dvojkovém (`%101`) zápisu; test existence souboru si chybějící datový soubor vyžádá od uživatele.
+
+Neumí se: vyhledání objektu (v Petrovi také není), uložení objektu do souboru, volba ovladače a videomódu (prohlížeč volí sám).
+Po etapě 6 má všechny prvky podporované 135 ze 136 ukázkových programů (chybí jen sériový port v PICDEV).
+Všech 8 programů ve složce 3DGRAPH běží včetně her Třináct duchů, Bechtor a Turbo Cars (datový soubor `.DAT` si vyžádají při prvním spuštění).
+
+## Etapa 7 – komunikace (NTH)
+
+- Sériový port přes Web Serial (jen Chrome/Edge), síťová hra přes WebSocket/WebRTC místo DirectPlay. Až podle zájmu.
+
+## Etapa 8 – okna a ovládací prvky Windows (hotovo 10. 12. 2026)
+
+1. **Prvky okna** (`src/runtime/winui.ts`): tabulka prvků s čísly jako v Petrovi, výchozí velikosti a umístění podle `WindowItemNew`, souřadnice v políčkách od spodního okraje rodiče.
+   Všechny typy: tlačítko (i implicitní, ikonové, přepínací), zaškrtávací a 3-stavový box, přepínač (skupiny), rámeček, text (vlevo, na střed, vpravo), ikona, obrázek, editační řádek, editační pole, RichEdit (RTF jen jako prostý text), seznam, seznam s editací, rozbalovací seznam (i s editací), indikátor, jezdce, posuvníky, záložky, tabulka.
+2. **Okna**: hlavní okno v dialogovém režimu (barva tlačítek místo grafiky, nebo grafické pozadí), změna velikosti, rámeček a titulek; nová okna jako modální plovoucí okna.
+3. **Události**: stisk tlačítka nebo změna prvku (i u rodičovského okna), vstupní zaměření, Enter = implicitní tlačítko, Esc = tlačítko pro Esc, požadavek zavření okna.
+4. **Písmo prvku**: tučné, šikmé, podtržené, přeškrtnuté, s patičkami, pevná rozteč, výška, šířka, barva písma a pozadí.
+5. **Dialogy**: zadání textu, otevření a uložení souboru (virtuální disk + nahrání z počítače), hledání, barva. Dále parametry programu, stav Num/Caps/Scroll Lock a Insert, atributy souborů, test myši v prvku.
+6. Opraveno: znak z kódu a kód znaku používají kódování Windows-1250 jako Petr (např. 154 = „š“).
+
+Po etapě 8 má všechny prvky podporované 127 ze 136 ukázkových programů a všech 127 se spustí bez chyby.
+Zbývá jen 3D (8 programů, jeden z nich i síťová hra) a sériový port (PICDEV).
+Rozdíly proti Windows: okno nejde maximalizovat jinak než na celou obrazovku ani minimalizovat; vzhled prvků je napodobený v HTML.
+
+## Etapa 9 – ladění a stíny (probíhá od 13. 12. 2026)
+
+1. **Stíny ve 3D** (`src/runtime/d3dshadow.ts`) podle `D3DF_RendShadow`: obrys objektu z hran mezi osvícenými a neosvícenými ploškami, kužel do bodu dopadu stínu (směr ke světlu 0 × dosah stínu, potomci od rodiče), přední strany +1 a zadní −1 do stencil bufferu, pak ztmavení míst ve stínu na polovinu. Kreslí se po skupině 7, před průhlednými objekty.
+2. **Hromadný převod** `npm run convert -- <složka> [výstup]`: všechny `.exe` programy Petra ve složce → `.petr.json`, názvy složek a souborů malými písmeny bez diakritiky.
+3. **Opravy z hraní**: zavírání okna křížkem (i nad dialogem, program končící na požadavek zavře okno), program s okenními prvky nebo 3D po skončení zavře okno, Esc po skončení, Alt+Enter = celá obrazovka, program se neptá na vlastní konfiguraci (.cfg, .ini, .sav). Esc patří programu, který čte klávesnici (herní menu), takový program se ukončí křížkem. Nadpis v dialozích zadání textu a souboru (uložení a načtení hry).
+4. **Prošlé hry**: Třináct duchů (úvod, menu, hra, menu Esc, uložení pozice), Bechtor (obchod, mise), Turbo Cars (závod), Penguins (high detail se stíny), Point 236 (hra, menu). Výkon: JavaScript zabere jen pár procent času snímku, zbytek je vykreslení na grafické kartě.
+
+## Průběžně
+
+- Testy: automatické testy interpretu na vzorových programech (`examples/`) a snímky obrazovky UI.
+- Vzorové programy: přidávat ke každé etapě aspoň jeden.
+- Konzola: zatím jako textový panel pod oknem běžícího programu – čeká na potvrzení, zda takto vyhovuje.
+
+## Doporučené pořadí
+
+Dokončit etapu 9 (procházení her a ukázek), potom komunikace podle zájmu (sériový port přes Web Serial, síťová hra přes WebSocket/WebRTC).
