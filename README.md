@@ -41,7 +41,7 @@ V `examples/` jsou dva ukázkové programy, otevřete je tlačítkem **Otevřít
 
 ### Horní lišta
 
-Tlačítka (obrázky z původního Petra) zleva: Spustit, Otevřít, Uložit | Zpět, Vpřed, Vyjmout, Kopírovat, Vložit, Smazat, Vybrat vše (rozbalí všechny větve aktivního okna) | Zvětšit, Zmenšit (zvětšení aktivního okna), Předešlá a Následující editace | Zamknout, Vypnout, Popis, Implicitní popis, Ikona (úprava ikony prvku uprostřed), Implicitní ikona | Deklarace, Předešlé a Další použití | Hledání textu, Zpětně text, Další text.
+Tlačítka (obrázky z původního Petra) zleva: Spustit, Otevřít, Uložit | Zpět, Vpřed, Vyjmout, Kopírovat, Vložit, Smazat, Vybrat vše (rozbalí všechny větve aktivního okna) | Zvětšit, Zmenšit (zvětšení aktivního okna), Předešlá a Následující editace | Zamknout, Vypnout, Popis, Implicitní popis, Ikona (úprava ikony prvku uprostřed), Implicitní ikona | Deklarace, Předešlé a Další použití | Hledání textu, Zpětně text, Další text, pole hledaného textu | Sbalit vše, Rozbalit vše (všechny větve stromu v aktivní sekci: proměnné, program, struktury i knihovna).
 Klávesy: F5, Ctrl+O, Ctrl+S, Ctrl+Z, Ctrl+Y, Ctrl+X/C/V, Delete, Ctrl+A, Alt+←/→, F2, Ctrl+F, F3, Shift+F3.
 
 ### Editory a pomůcky (etapa 2)

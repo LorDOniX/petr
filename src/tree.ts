@@ -53,6 +53,21 @@ export class TreeView<T> {
     this.el.addEventListener('keydown', (e) => this.onKey(e));
   }
 
+  /** Rozbalí nebo sbalí všechny větve stromu (tlačítka Rozbalit vše / Sbalit vše). Vrací počet změněných větví. */
+  setAllExpanded(v: boolean): number {
+    let n = 0;
+    const rec = (l: T[]) => {
+      for (const t of l) {
+        if (!this.a.hasChildren(t)) continue;
+        if (this.a.expanded(t) !== v) (this.a.setExpanded(t, v), n++);
+        rec(this.a.children(t));
+      }
+    };
+    rec(this.a.roots());
+    this.render();
+    return n;
+  }
+
   render() {
     const scroll = this.el.scrollTop;
     this.byKey.clear();

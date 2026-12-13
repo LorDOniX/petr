@@ -20,6 +20,15 @@ import { TreeView, drag, type DragPayload, type DropPos, type TreeAdapter } from
 type TreeName = 'global' | 'local' | 'edit' | 'struct' | 'classes';
 type PanelName = 'global' | 'local' | 'detail' | 'struct' | 'classes';
 
+/** Ikona tlačítek Sbalit vše / Rozbalit vše: malý strom s rámečkem − nebo + (jako přepínače větví). */
+const TREE_ICON = (k: 'plus' | 'minus') =>
+  `<svg class="tbs" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">` +
+  `<path d="M4.5 9v6M5 10.5h4M5 14.5h4" stroke="#404040" stroke-dasharray="1 1" fill="none"/>` +
+  `<rect x="9.5" y="9.5" width="5" height="2" fill="#ffd84a" stroke="#806000"/>` +
+  `<rect x="9.5" y="13.5" width="5" height="2" fill="#ffd84a" stroke="#806000"/>` +
+  `<rect x="0.5" y="0.5" width="8" height="8" fill="#fff" stroke="#404040"/>` +
+  `<path d="M2 4.5h5${k === 'plus' ? 'M4.5 2v5' : ''}" stroke="#000" fill="none"/></svg>`;
+
 /** Horní lišta: [akce, popis, index obrázku v toolbar.png] – pořadí a obrázky jako v Petrovi. */
 const TOOLBAR: ([string, string, number] | '|')[] = [
   ['run', 'Spustit (F5)', 0],
@@ -261,6 +270,9 @@ export class App {
         b === '|' ? '<span class="sep"></span>' : `<button data-a="${b[0]}" title="${b[1]}"><span class="tbi" style="background-position:-${b[2] * 16}px 0"></span></button>`,
       ).join('')}
         <input class="tb-find" type="search" placeholder="hledaný text" title="Hledaný text – Enter: další, Shift+Enter: předchozí" />
+        <span class="sep"></span>
+        <button data-a="treeclose" title="Sbalit vše – sbalí všechny větve stromu v aktivní sekci">${TREE_ICON('minus')}</button>
+        <button data-a="treeopen" title="Rozbalit vše – rozbalí všechny větve stromu v aktivní sekci">${TREE_ICON('plus')}</button>
         <span class="tb-right">
           <button data-a="programs" class="txt" title="Otevřít program ze složky převedených programů (složky a programy s ikonami jako v Petrovi)">Otevřít program</button>
           <button data-a="new" class="txt" title="Nový program">Nový</button>
@@ -1593,6 +1605,10 @@ export class App {
       }
       case 'all':
         return this.expandAll();
+      case 'treeopen':
+        return this.treeAll(true);
+      case 'treeclose':
+        return this.treeAll(false);
       case 'zin':
         return this.setZoom(1);
       case 'zout':
@@ -1945,6 +1961,17 @@ export class App {
     }
     saveLocal(this.prog);
     this.renderAll();
+  }
+
+  /** Sbalit vše / Rozbalit vše: všechny větve stromu v aktivní sekci. */
+  private treeAll(open: boolean) {
+    const k = this.activePanel;
+    const tv = k === 'detail' ? this.editTree : this.trees[k];
+    const title = this.root.querySelector(`.p-${k} > h2`)?.textContent ?? '';
+    if (!tv) return this.status('V této sekci není strom k ' + (open ? 'rozbalení.' : 'sbalení.'));
+    const n = tv.setAllExpanded(open);
+    if (k !== 'struct' && k !== 'classes') saveLocal(this.prog);
+    this.status(`${title}: ${open ? 'rozbaleno' : 'sbaleno'} ${n} ${n === 1 ? 'větev' : n >= 2 && n <= 4 ? 'větve' : 'větví'}.`);
   }
 
   private setZoom(dir: 1 | -1) {

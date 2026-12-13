@@ -22,6 +22,8 @@ body {
 .toolbar button:active:not(:disabled), .toolbar button.on { border-color: #808080 #fff #fff #808080; background: #e8e6e0; }
 .toolbar button:disabled { cursor: default; }
 .toolbar button:disabled .tbi { filter: grayscale(1); opacity: 0.35; }
+.toolbar button:disabled .tbs { opacity: 0.35; }
+.toolbar .tbs { display: block; }
 .toolbar .tbi { width: 16px; height: 16px; background: url(toolbar.png) no-repeat; image-rendering: pixelated; }
 .toolbar .sep { width: 2px; height: 20px; border-left: 1px solid #808080; border-right: 1px solid #fff; margin: 0 4px; }
 .toolbar .tb-find { font: inherit; width: 150px; margin-left: 4px; padding: 1px 4px; border: 2px inset #eee; }
